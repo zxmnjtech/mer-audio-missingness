@@ -1,0 +1,39 @@
+{
+  "definition": "One visible model-input position for a recording in an epoch of the selected training recipe.",
+  "historical_records": "Historical fit records establish validation-selected checkpoint and model identity. The historical trainer regenerated final mask banks after fitting.",
+  "replay": "Independent PCG64 replay verified every deposited final mask byte. There is no per-minibatch forward-input trace in this release.",
+  "checks": [
+    "Legal mask starts and byte shapes",
+    "Independent replay equality for both arms",
+    "B0 original gap hidden at every epoch",
+    "Per-recording matched deletion each epoch",
+    "Equal cumulative dose for equal horizons"
+  ],
+  "evidence_sha256": "42ea4fa5faf0855a5ecdf679b14699fe1f416e9d24d9f58d90d0d39aef4a018f",
+  "corpora": {
+    "CREMA-D": {
+      "train_recordings": 4485,
+      "paired_recording_epochs_validated": 322920,
+      "final_mask_bytes_replayed_and_verified": 645840,
+      "recording_window_arm_seed_rows": 80730,
+      "input_npz_sha256": "86fdacf40b118d74135618399d34325bfec3377e97827637a13a7402207ac071"
+    },
+    "RAVDESS": {
+      "train_recordings": 528,
+      "paired_recording_epochs_validated": 38016,
+      "final_mask_bytes_replayed_and_verified": 76032,
+      "recording_window_arm_seed_rows": 9504,
+      "input_npz_sha256": "aa4c096637f948326fcbda9d25f9d2d633044bc01c57e8bbd399159797780999"
+    },
+    "EmotionTalk": {
+      "train_recordings": 11342,
+      "paired_recording_epochs_validated": 816624,
+      "final_mask_bytes_replayed_and_verified": 1633248,
+      "recording_window_arm_seed_rows": 204156,
+      "input_npz_sha256": "3c78b32ebe15d2b21d8c06f230324f90304d24b136cedea7a0982ed81b909798"
+    }
+  },
+  "total_paired_recording_epochs": 1177560,
+  "total_final_mask_bytes_verified": 2355120,
+  "total_recording_window_rows": 294390
+}

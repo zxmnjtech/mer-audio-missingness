@@ -1,0 +1,36 @@
+{
+  "type": "Retrospective training-input audit of the previously selected M0 and B0 models",
+  "corpora": [
+    "CREMA-D",
+    "RAVDESS",
+    "EmotionTalk"
+  ],
+  "training_seeds": [
+    20260929,
+    20260930,
+    20261001
+  ],
+  "positions": "One-based, chronological local audio segments 1–8",
+  "unit": "One model-input exposure when a position is unmasked in the training example of an epoch. Each recording occurs once per epoch.",
+  "comparison": "M0 minus B0. Require identical per-recording deletion counts in every corresponding epoch.",
+  "windows": {
+    "common_checkpoint": "Primary deletion-matched description; include epochs 1 to the earlier of the two selected checkpoints.",
+    "selected_checkpoint": "Each arm's own validation-selected checkpoint. Report actual epoch counts and cumulative-dose differences.",
+    "full_schedule": "All executed epochs of the selected candidate recipe. Later epochs may not contribute to the selected checkpoint. Never pool hyperparameter trials."
+  },
+  "primary_measures": [
+    "distinct positions per recording ever visible",
+    "percentage of recordings with all 8 positions ever visible",
+    "eight counts per recording, seed, arm and window"
+  ],
+  "secondary": [
+    "position-specific counts and proportion ever visible",
+    "paired recording-level differences",
+    "coverage by epoch",
+    "number of initially missing positions ever visible"
+  ],
+  "aggregation": "Summarize recordings within each corpus, seed, arm and window. Give seeds equal weight in descriptive corpus means. No pooling across corpora and no new hypothesis tests.",
+  "source_policy": "Attribute fit length, chosen checkpoint and model aliases to historical files. A post-fit bank recomputed with the selected rule is not an online batch trace. Recompute it independently and compare every final bit.",
+  "exclusions": "Training rows only; no evaluation predictions, validation or test examples, audio/video values, or labels are required.",
+  "interpretation": "Describes exposure to the input; does not measure attention, emotional information, or its causal contribution to previously reported performance."
+}

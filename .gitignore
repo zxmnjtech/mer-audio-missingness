@@ -18,6 +18,10 @@ __pycache__/
 *.parquet
 *.gz
 !/results/reproducibility/speaker_confusions.json.gz
+!/results/training_coverage/inputs/CREMA-D.npz
+!/results/training_coverage/inputs/RAVDESS.npz
+!/results/training_coverage/inputs/EmotionTalk.npz
+!/results/training_coverage/recording_counts.csv.gz
 /reproduced/
 *.zip
 *.7z

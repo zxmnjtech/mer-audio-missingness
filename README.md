@@ -43,6 +43,7 @@ The gaps are synthetic. Matching the deletion count still allows the two trainin
 | If you want to… | Start here |
 | --- | --- |
 | Recompute the main numbers and inspect their inputs | [Scoring script](scripts/reproduce_main.py) · [Reference CSV](results/main_comparison.csv) · [Speaker-level counts and provenance](results/reproducibility/README.md) |
+| Count how often each of eight audio positions was available during training | [Three-corpus report, figures and reproduction commands](results/training_coverage/README.md) · [Per-recording counts](results/training_coverage/recording_counts.csv.gz) |
 | Find the code, protocols and reports for a particular experiment | [Experiment index / 实验索引](docs/EXPERIMENTS.md) |
 | Replay inference or retrain with the original assets | [Data, access restrictions, versions and historical commands](docs/REPRODUCING.md) |
 | Inspect the original evidence or download the first snapshot | [Expanded historical files](experiments/) · [Initial ZIP and checksum](archive/README.md) |

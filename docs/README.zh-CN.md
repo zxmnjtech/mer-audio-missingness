@@ -32,6 +32,8 @@ python scripts/reproduce_main.py --bootstrap --output reproduced/main.csv
 
 ## 重新计算、重放推理与重新训练
 
+新增的[三库训练覆盖分析](../results/training_coverage/README.md)逐录音列出八个音频位置的可见次数，并区分历史训练记录、按规则重放的掩码和验证集选中检查点的轮数。仅用仓库中的匿名输入即可复算全部表格与图。
+
 - **复算论文主表**使用随库提供的[聚合计数](../results/reproducibility/README.md)，不需要 GPU、原始录音或本地模型。
 - **重放逐录音预测**需要恢复对应划分、冻结的分类头和预处理参数、具有权限的局部特征以及锁定的测试掩码。
 - **重新训练**还需要按语料使用条件准备音视频、冻结编码器和视觉缓存。涉及历史绝对路径的入口、实际命令和依赖写在[复现指南](REPRODUCING.md)。原始实验及其内部路径保持在 [experiments/](../experiments/)，首次归档保存于 [archive/](../archive/)。
