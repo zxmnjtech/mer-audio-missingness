@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-21T09:11:45.272860+00:00",
+  "code": {
+    "design.py": "e5ef6c48fa62305ae9ec53f93d03c01e0cfc6465fde191dabb5fd9f093a60712",
+    "drive.py": "71ed07a2d5e45d40c08e249c0478db65e07dd02c5f73cb0f135bdafe765ca406",
+    "evaluate.py": "5cc3e1bd9461d083e79d8198f0d05289b331e28c177c3373d66d793714b64282",
+    "prepare_inputs.py": "b636227ba1212b56b4f46d9ce943554aa4d954b4d3393543435c1008b4a273ef",
+    "score.py": "5a9c8883036959fbf04668d3b0d1d2446736de6cb3be862a4ccdf4f3ab14e7db"
+  },
+  "protocol_sha256": "aa3b95a069d1100d9e8a201622dbcecc2e1fb0d6cd20031dda29cdea3faf08ea",
+  "source_list_sha256": "ee051de314e3de8a7e3efe1c753f09f595130a76876b815873663c41af8d5bef",
+  "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Jun 11 2026, 15:13:20) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "D:\\Anaconda\\envs\\mer\\python.exe",
+  "torch": "2.12.1+cu126",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti, 16380 MiB, 560.94",
+  "seconds": 0.4241489000269212
+}

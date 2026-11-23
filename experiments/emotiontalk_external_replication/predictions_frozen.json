@@ -1,0 +1,50 @@
+{
+  "utc": "2026-11-22T13:58:22.965141+00:00",
+  "test_labels_read": false,
+  "seconds": 3.265387199993711,
+  "allocated_MiB": 238.42333984375,
+  "reserved_MiB": 378.0,
+  "permits": [
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20260929\\B_100\\B.pt",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20260929\\B_100\\scale.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20260929\\shared_0\\A.pt",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20260929\\shared_0\\E.pt",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20260929\\shared_0\\scale.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20260930\\B_0\\B.pt",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20260930\\B_0\\scale.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20260930\\B_100\\B.pt",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20260930\\B_100\\scale.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20260930\\matched_0\\M.pt",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20260930\\matched_0\\scale.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20260930\\shared_0\\E.pt",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20260930\\shared_0\\scale.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20261001\\B_0\\B.pt",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20261001\\B_0\\scale.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20261001\\B_100\\B.pt",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20261001\\B_100\\scale.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20261001\\matched_0\\M.pt",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20261001\\matched_0\\scale.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20261001\\shared_0\\E.pt",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\fits\\20261001\\shared_0\\scale.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\visible_test\\idx.npy",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\visible_test\\reverse_starts.npy",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\visible_test\\start0.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\visible_test\\start1.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\visible_test\\start2.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\visible_test\\start3.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\visible_test\\start4.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\visible_test\\start5.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\visible_test\\v.npy"
+  ],
+  "denied_probes": [
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\construction\\truth_evaluation_only.csv",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\construction\\manifest.csv",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\data\\100\\train.npz",
+    "E:\\mer_fusion_project\\emotiontalk_external_replication\\trusted_features\\local_audio.npy"
+  ],
+  "sha256": {
+    "predictions/20260929.npz": "adf1720aa156c480943003eedd318ba76dd8078daedf87a5b8ba5811be8e38ce",
+    "predictions/20260930.npz": "9cf73b72a5aa010a9125dc6984d48e08da73623996b6a9f6240caee903cc533b",
+    "predictions/20261001.npz": "5ff4f9c4c37b59330c596765b059b19b2fb6081e433dddb2b01dc271303a3957"
+  }
+}

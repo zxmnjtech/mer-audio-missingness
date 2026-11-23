@@ -1,0 +1,68 @@
+{
+  "datasets": [
+    "CREMA-D",
+    "RAVDESS"
+  ],
+  "masks": [
+    731035,
+    731036,
+    731037
+  ],
+  "training": [
+    20260929,
+    20260930,
+    20261001
+  ],
+  "classes": [
+    "ANG",
+    "DIS",
+    "FEA",
+    "HAP",
+    "NEU",
+    "SAD"
+  ],
+  "starts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "bins": 8,
+  "width": 3,
+  "versions": {
+    "main": [
+      1,
+      1
+    ],
+    "half_strength": [
+      1,
+      0.5
+    ],
+    "half_alpha": [
+      0.5,
+      1
+    ],
+    "double_alpha": [
+      2,
+      1
+    ]
+  },
+  "temperature": 1,
+  "formula": "z[y] - lambda*log((n[y,m]+alpha)/(n[y]+6*alpha)); retain source label prior",
+  "primary": "main-A / six / MacroF1",
+  "key_secondary": "main-E / six / MacroF1",
+  "references": "E independent video; B final reference only",
+  "selection": "all fixed; no training, validation, early stopping, tuning, or test prior estimation",
+  "draws": "score six starts separately then average; each historical supplementary condition average its 8 draws",
+  "worst": "each model and metric within each bootstrap: min(keep,unlink,reverse); max for probability losses",
+  "drop": "keep minus reverse for recognition; reverse minus keep for probability losses; positive means deterioration",
+  "cluster": "10000 paired test-speaker percentile draws, seed 424242, preserve all clips, masks and models; within-pair differences then equal mean of nine",
+  "probability": "multiclass NLL natural log; Brier sum over six squared errors per recording",
+  "stable": "all nine paired differences positive AND lower speaker CI > 0; assessed separately for each corpus",
+  "rare": "observed train cell <10 clips incl zero; diagnostic grouping by true class and actual test start, no exclusions",
+  "secondary": "nominal 95% intervals, exploratory; no familywise adjustment",
+  "complete": "complete inputs have no mask start, outside this question",
+  "data_scope": "Both corpora informed design. CREMA-D exploratory, RAVDESS locked follow-up on previously used dataset."
+}

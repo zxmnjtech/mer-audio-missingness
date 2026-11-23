@@ -1,0 +1,64 @@
+{
+  "UTC": "2026-11-21T09:20:22.051759+00:00",
+  "mask_generator": "stage 1 sample_starts(y,rng,'keep') replayed exactly on all 6 A manifests",
+  "features": {
+    "CREMA-D": "official MP3; independent 8-bin WavLM; historical global video",
+    "RAVDESS": "published speech WAV; independent 8-bin WavLM; historical global video"
+  },
+  "class_columns": {
+    "0": "ANG",
+    "1": "DIS",
+    "2": "FEA",
+    "3": "HAP",
+    "4": "NEU",
+    "5": "SAD"
+  },
+  "dropped_slots": {
+    "0": [
+      0,
+      1,
+      2
+    ],
+    "1": [
+      1,
+      2,
+      3
+    ],
+    "2": [
+      2,
+      3,
+      4
+    ],
+    "3": [
+      3,
+      4,
+      5
+    ],
+    "4": [
+      4,
+      5,
+      6
+    ],
+    "5": [
+      5,
+      6,
+      7
+    ]
+  },
+  "score_axes": [
+    "start",
+    "opaque idx",
+    "class"
+  ],
+  "historical_predictions": "hard integer labels; all missing-input logits recomputed from frozen head and frozen train scale",
+  "training": "unweighted cross_entropy(reduction='none').mean(); permutation without replacement each epoch",
+  "source_equivalence": "ordinary empirical sampling and loss; minibatches and learned model do not imply an exact posterior",
+  "B_role": "final evaluation checkpoint and training-fitted scaler only; no B input feature pack or validation performance in priors or selection",
+  "checks": {
+    "labels_for_scores": false,
+    "changed_training_masks": false,
+    "full_training_audio_used": false,
+    "trainings": 0
+  },
+  "sources": "ee051de314e3de8a7e3efe1c753f09f595130a76876b815873663c41af8d5bef"
+}

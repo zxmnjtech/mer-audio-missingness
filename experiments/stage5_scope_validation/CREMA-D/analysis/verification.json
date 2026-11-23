@@ -1,0 +1,23 @@
+{
+  "utc": "2026-11-21T09:49:06.211942+00:00",
+  "verified_fusion_fits": 36,
+  "independent_intervals": {
+    "B-A six": [
+      0.07962341302520352,
+      0.10662289468771916
+    ],
+    "A_fixed-A six": [
+      0.05981138514590096,
+      0.08105831087438402
+    ],
+    "P-S worst": [
+      0.007347838288467233,
+      0.02639654204061183
+    ]
+  },
+  "max_abs_cpu_replay_logit_error": 3.5383163528024397e-06,
+  "max_abs_independent_metric_error": 0.0,
+  "probabilities_independently_rebuilt": true,
+  "assignment_replay": true,
+  "seconds": 1.1106390999630094
+}

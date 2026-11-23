@@ -1,0 +1,4 @@
+seed,seconds,peak_allocated_MiB,peak_reserved_MiB,command
+20260929,4.5339182000025176,296.6220703125,354.0,D:\Anaconda\envs\mer\python.exe -B E:\mer_fusion_project\cremad_missing_shift_20261121_r1\official_audio.py seed 20260929
+20260930,4.614582300011534,296.6220703125,354.0,D:\Anaconda\envs\mer\python.exe -B E:\mer_fusion_project\cremad_missing_shift_20261121_r1\official_audio.py seed 20260930
+20261001,4.61190139997052,296.6220703125,354.0,D:\Anaconda\envs\mer\python.exe -B E:\mer_fusion_project\cremad_missing_shift_20261121_r1\official_audio.py seed 20261001

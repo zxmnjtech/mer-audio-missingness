@@ -1,0 +1,3 @@
+﻿source,file,sha256,delta,lo,hi
+首轮 AudioWAV 主分析,E:\mer_fusion_project\cremad_missing_shift_20261121_r1\analysis\paired_ci.csv,5ba78e8c0d0fc2d009fafd89b320daf86094760f4575e0e84188429e15f38b78,0.1201750156937393,0.1029031946157772,0.1364706540372925
+首轮官方 MP3 补充分析,E:\mer_fusion_project\cremad_missing_shift_20261121_r1\official_mp3\analysis\paired_ci.csv,ceae01769ce653a35171fd31d828de8d39c7cf2b0abb85505ddf15f13cb14ec3,0.1145450502467246,0.0989551210793034,0.1308791241293811

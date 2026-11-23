@@ -1,0 +1,7 @@
+{
+  "protocol.json": "63d20f8f0ddc5944e628ba069fae40f221dc8c2161d069675d3e42bea3fc8fea",
+  "train.py": "868b203e3d754fc9fde5719f1be5617132ceb74ee319d7266765c68e618cec94",
+  "evaluate.py": "28c8fea0f0412ededba4ab95098e99208f9f587061ca2189f762eece79f036b0",
+  "build.py": "ce2a06dbfd51d77152fe2cd3d5a56d482e815b2ea24c627d7302a4703d95ca52",
+  "run.py": "4c2d8fcdfbfbdbf69f5944e2f37e5935d82c537499b0953f32d4c7dd5621d6fa"
+}

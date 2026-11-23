@@ -1,0 +1,34 @@
+{
+  "seconds": 2.53904349997174,
+  "speakers": [
+    1008,
+    1009,
+    1012,
+    1017,
+    1022,
+    1029,
+    1039,
+    1043,
+    1046,
+    1052,
+    1064,
+    1067,
+    1070,
+    1079,
+    1081,
+    1084,
+    1085,
+    1088
+  ],
+  "n_test": 1456,
+  "n_quality_ok": 1456,
+  "test_silent": 0,
+  "duration_flag": 0,
+  "max_duration_difference": 0.05431250000000043,
+  "inputs": [
+    "E:\\mer_fusion_project\\cremad_missing_shift_20261121_r1\\official_mp3\\runs_v2\\seed_20260929\\predictions.csv.gz",
+    "E:\\mer_fusion_project\\cremad_missing_shift_20261121_r1\\official_mp3\\runs_v2\\seed_20260930\\predictions.csv.gz",
+    "E:\\mer_fusion_project\\cremad_missing_shift_20261121_r1\\official_mp3\\runs_v2\\seed_20261001\\predictions.csv.gz"
+  ],
+  "cluster_draws": 10000
+}

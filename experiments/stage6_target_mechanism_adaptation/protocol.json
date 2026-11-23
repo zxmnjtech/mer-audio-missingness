@@ -1,0 +1,42 @@
+{
+  "models": "9 permanent-A MLPs and 3 frozen independent video heads per corpus. No training audio or retraining.",
+  "assignment": [
+    731035,
+    731036,
+    731037
+  ],
+  "training": [
+    20260929,
+    20260930,
+    20261001
+  ],
+  "roles": "sort historical validation actors, default_rng(618301).permutation; first half calibration and second half adaptation, preserve test and train. Historical validation used in previous model HP selection. Historical tests informed direction.",
+  "adaptation": [
+    310991,
+    310997,
+    311009
+  ],
+  "test": [
+    411013,
+    411031,
+    411041
+  ],
+  "conditions": [
+    "keep",
+    "unlink",
+    "reverse"
+  ],
+  "draws": "3 independent adaptation masks x 3 independent test masks; one start per recording/batch. Roles and repeats never pooled for estimation",
+  "mechanism": "common across roles: known nominal early-family probabilities .9/.1 (opposite halves of classes), .5/.5, .1/.9; within family equiprobable 3 starts. Independent categorical draws. Historical exact quotas only for reproduction.",
+  "signal": "CREMA-D first assignment/training pair only, beta=+2 fifth-stage saved probabilities. Diagnostic conditional average oracle only. Same 3x3 draws, outside primary worst.",
+  "source": "empirical train class prior times Laplace(1) conditional position distribution, normalize by column; no reweighting",
+  "oracle": "true test class mix and generator-expected joint, never realized cross-tab for oracle. No estimation software until first oracle gate",
+  "gate": "first CREMA pair mean over 3 test draws: oracle-fixed keep >=.02, average >=.01, unlink and reverse each >=-.02 MacroF1",
+  "methods": "BBSE nonnegative simplex least squares, and Tikhonov shrinkage to independent positions with source class mix; hard video confusion. Each column sum constrained to empirical position frequency.",
+  "selection": "CREMA calibration-only three disjoint actor folds, rotate C-fit / unlabeled pseudo-adapt / heldout source labels. 8 internal random class-to-position kernels. Choose ridge from [.001,.01,.1,1] by heldout class NLL given position; tie larger ridge. Transfer unchanged to RAVDESS. No target error or mechanism name.",
+  "numerics": "minimum-norm via faces of simplex; smoothing .5 per class per column at scoring; abs log-ratio cap log(20). On empty column use source class prior. Missing calibration class or solver failure: fixed; rank deficient: BBSE fixed, ridge still regularized. Constants prespecified, source-only qualification before use.",
+  "rav_gate": "valid CREMA ridge fit on >50% main batches; mean keep gain ridge-fixed >=.01 and mean of 3 conditions >= fixed-.01. No RAV-specific tuning.",
+  "deployment_criterion": "standard ridge practically adequate if keep vs raw, unlink and reverse vs fixed each have lower paired bound >=-.02 and worst vs fixed lower bound >=-.02. Describe point and interval separately. Two percentage points are a feasibility margin.",
+  "bootstrap": "10000 paired test-speaker percentiles seed 424242; same weights all methods/conditions; per mask/train/adapt average test draws, recompute worst within each bootstrap; then equal mean. Conditional on frozen models and realized adaptation batches. Report three seed axes and test-draw variation separately.",
+  "analytic": "Full test labels only in trusted constructor/oracle and final evaluator. Actual estimator accepts source calibration video predictions+labels, counts and anonymous target video predictions+positions only."
+}

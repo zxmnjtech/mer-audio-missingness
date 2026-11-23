@@ -1,0 +1,53 @@
+{
+  "seeds": [
+    20260929,
+    20260930,
+    20261001
+  ],
+  "labels": [
+    "ANG",
+    "DIS",
+    "FEA",
+    "HAP",
+    "NEU",
+    "SAD"
+  ],
+  "initial_seed": 731035,
+  "access_seed": 731036,
+  "epochs": 24,
+  "batch": 256,
+  "lr": [
+    0.0003,
+    0.001,
+    0.003
+  ],
+  "wd": 0.001,
+  "budget": [
+    0,
+    0.25,
+    1
+  ],
+  "cap": [
+    2,
+    4,
+    8
+  ],
+  "eta": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "scaler": "all methods: fixed five available bins only, training clips only",
+  "validation": "one fixed incomplete validation view; stage 2 worst-projected F1, positive log-odds-balanced early/late rates",
+  "extra": "Bernoulli budget per inaccessible clip; if active remove exactly one uniformly chosen available bin",
+  "matched": "full access counterpart with same per-clip epoch extra deletion count",
+  "test": "locked previous MP3 test starts; plus six uniform starts on every clip, average six per-start scores",
+  "bootstrap": 10000,
+  "bootstrap_seed": 424242,
+  "tolerance_pp": 2,
+  "decision": "stable gain: all seeds positive and speaker-paired 95% lower bound >0; stable material access deficit: 100%-restricted lower bound >2pp plus positive all seeds; advance mechanism research only if simple controls also leave material deficits",
+  "access": [
+    0,
+    100
+  ]
+}

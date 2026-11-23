@@ -1,0 +1,41 @@
+{
+  "dataset": "CREMA-D historical A fixed missing data only, original five local WavLM + log RMS segments; exploratory",
+  "assignment": [
+    731035,
+    731036,
+    731037
+  ],
+  "training": [
+    20260929,
+    20260930,
+    20261001
+  ],
+  "classes": [
+    "ANG",
+    "DIS",
+    "FEA",
+    "HAP",
+    "NEU",
+    "SAD"
+  ],
+  "inputs": "Stage 7 train-only scalers, historical equal audio and E video frozen per corresponding run; same five segments, no new masking",
+  "pairing": "Two disjoint true adjacent pairs + one singleton. Enumerate legal maximum matchings lexicographically on chronological visible-slot indices. Choose one uniformly with NumPy PCG64 SeedSequence([15827,opaque_idx,true_start]); fixed across epochs, arms and training seeds. Metadata and singleton index never enter a trainable forward.",
+  "model": "Frozen video logits + five frozen single-segment logits averaged + mean of two pair scores. Pair MLP 1538->64 ReLU->6 on concatenated standardized 769d features. Ordered g(u,v); symmetric (g(u,v)+g(v,u))/2. No global pair order dependence; no slot numbers, gap start, pair count variation, or zero-padded slots in the head.",
+  "fitting": {
+    "lr": 0.001,
+    "epochs": 12,
+    "batch": 256,
+    "weight_decay": 0.001,
+    "optimizer": "AdamW",
+    "loss": "fused utterance CE; historical auxiliary loss used in frozen base only",
+    "selection": "zero new grid or stopping search, exact stage7 locked optimizer budget",
+    "initialization": "default PyTorch hidden affine, zero final layer for zero residual, identical per paired training seed",
+    "shuffle": "default_rng(training+111), historical near-equal minibatches"
+  },
+  "validation": "shared fixed stage3 validation panel; check shapes/symmetry/baseline parity, no selection",
+  "main": "Ordered minus symmetric reverse Macro-F1; within each model and draw compute six-class Macro-F1 before equal-weighting eight draws and nine seed pairs",
+  "keep_cost": "symmetric minus ordered in keep, positive indicates a cost; also report signed ordered minus equal/video on both conditions",
+  "criteria": "Stable directional benefit requires all 9 paired reverse differences >0 AND 95% paired test-speaker percentile lower bound >0. Otherwise stop order-model expansion; no further seeds/data/model search.",
+  "uncertainty": "same 10000 historical speaker draws, seed 424242. Whole recordings and all versions move together across methods and seed pairs. CI conditional on nine trained pairs and masks. Secondary intervals nominal.",
+  "scope": "only reverse and keep, eight historical shared draws each, only CREMA-D; all test labels reserved for post-freeze evaluation"
+}

@@ -1,0 +1,26 @@
+{
+  "command": "D:\\Anaconda\\envs\\mer\\python.exe -B E:\\mer_fusion_project\\stage4_mask_prior_correction\\deliver.py",
+  "verification_command": "D:\\Anaconda\\envs\\mer\\python.exe -B E:\\mer_fusion_project\\stage4_mask_prior_correction\\verify_report_data.py",
+  "utc": "2026-11-21T09:22:03.748643+00:00",
+  "report_tables": 23,
+  "sections": 6,
+  "checks": {
+    "CREMA-D": {
+      "all_completed": true,
+      "independent_ci": [
+        0.04978582508016086,
+        0.06714388596349455
+      ],
+      "max_probability_error": 7.771561172376096e-16
+    },
+    "RAVDESS": {
+      "all_completed": true,
+      "independent_ci": [
+        0.045177210254233616,
+        0.07217106027976089
+      ],
+      "max_probability_error": 6.661338147750939e-16
+    }
+  },
+  "seconds": 0.17911379999713972
+}

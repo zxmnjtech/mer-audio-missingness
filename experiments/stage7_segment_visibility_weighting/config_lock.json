@@ -1,0 +1,35 @@
+{
+  "utc": "2026-11-21T13:07:35.137124+00:00",
+  "selected": {
+    "lr": 0.001,
+    "epochs": 12,
+    "aux": 0.25
+  },
+  "development_scores": {
+    "lr": 0.001,
+    "epochs": 12,
+    "aux": 0.25,
+    "average": 0.6294348742696286,
+    "sentence": 0.6248636748621003,
+    "equal": 0.6261740385637373,
+    "record": 0.632806475112558,
+    "segment": 0.6338953085401186
+  },
+  "verify_weights_error": 1.7763568394002505e-15,
+  "protocol_hash": "74de3784fb3a39389b0e2336e181efc59e88107834a6ffb0a83db9fe990586d7",
+  "weight_files": {
+    "731035": "3166e8c89f84ba6e559375f06e56b0e181756233b1d2cc806889da2d8af9d8d4",
+    "731036": "fbdc80a1c1b847f6cad2763c2595fc1c1712c689af49197b541fae1edd6fd59c",
+    "731037": "e33c6f63c0f6f81c1da165f6e95eab49278971b82b4603345c2dc53d3b604f67"
+  },
+  "candidate_hash": "145b9bae6fbd3565e5634891d727256624ff1b6d59739e73629914935b6b6782",
+  "code": {
+    "evaluate.py": "8dc3a9f586acb91cc767a71eb53f312d8a70f6b790574809ffca8ac84294b7cd",
+    "infer.py": "9eb7a18dccdccc529665cff9a5b2401b2e03b299a93d578170bd9eec2e8ced5f",
+    "prepare.py": "93836cbc93d193a310e13c30abefc5b2558d3ee0c3d71829bcec7d74a30db703",
+    "run.py": "9c28a623bd4d6ca82744731077ca445927f5dc274a8251684cfcd0fbbe023c6a",
+    "settings.py": "324b2b743dfb6a9631adb05dc6c1e9082aa5288294622aa3510dd7b6f98aa268",
+    "train.py": "c1df0dcadd1a54635c09c5d5e30b80894236f3e98284ca6b7b0885dd6ce4aac2",
+    "verify.py": "7b854909efeffbb761ee689d2a6c54beb474d366291c3dfc3d1bdd5d98e1821f"
+  }
+}

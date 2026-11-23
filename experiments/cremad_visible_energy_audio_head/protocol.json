@@ -1,0 +1,34 @@
+{
+  "dataset": "CREMA-D A only; historical exploratory speaker-disjoint set",
+  "roles": {
+    "test": {
+      "n": 1456,
+      "speakers": 18
+    },
+    "train": {
+      "n": 4485,
+      "speakers": 55
+    },
+    "val": {
+      "n": 1468,
+      "speakers": 18
+    }
+  },
+  "assignment": [
+    731035,
+    731036,
+    731037
+  ],
+  "training": [
+    20260929,
+    20260930,
+    20261001
+  ],
+  "voice": "raw per-segment log RMS e; b=tanh((e-mean(e))/1 natural log RMS unit); w=b-mean(b); c=mean(w*(h-mean(h))), h 64d frozen post-ReLU segment activation, new bias-free zero-initialized 64->6 residual. Raw stage7 equal audio logits and frozen video logits have unit weight.",
+  "sham": "Within-recording uniform permutation of w relative to h, 5! including identity, independent of labels, features and mask. PCG64 SeedSequence([703021,opaque_idx]), fixed across epochs, conditions, and mask/train seeds. The actual original (energy-including) segment embeddings stay intact in both arms.",
+  "training_rule": "Frozen WavLM, stage7 equal head, video head and visible-data scaler. Both residuals alone train utterance CE, 384 parameters; identical zero initialization, AdamW lr=.001 wd=.001, 12 epochs, approx 256 batch same historical shuffled order.",
+  "primary": "reverse Macro-F1: prosody minus equal; mechanism control prosody minus sham; gate for each 9/9 >0 and paired speaker CI lower >0. Only retain candidate if both pass. Keep and versus video descriptive. No grids or additional seeds.",
+  "uncertainty": "8 shared draws per condition; per draw per-model six-class Macro-F1; equal across draws and nine models; 10000 paired historical speaker draws conditional on fits and masks.",
+  "role_boundary": "known historical CREMA-D outcomes informed research design; no new test outcomes before freezing; no other corpus; no extension if gate fails.",
+  "resources": "RTX 4060 Ti; per-process CUDA peak allocation saved"
+}

@@ -1,0 +1,2 @@
+# Used by the CPU speaker-cluster bootstrap on Python 3.10.
+numpy==1.26.4

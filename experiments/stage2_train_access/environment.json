@@ -1,0 +1,14 @@
+{
+  "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Jun 11 2026, 15:13:20) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "D:\\Anaconda\\envs\\mer\\python.exe",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "torch": "2.12.1+cu126",
+  "transformers": "5.15.0",
+  "sklearn": "1.7.2",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "nvidia_smi": "name, memory.total [MiB], driver_version\nNVIDIA GeForce RTX 4060 Ti, 16380 MiB, 560.94",
+  "previous_source": "E:\\mer_fusion_project\\cremad_missing_shift_20261121_r1\\official_mp3",
+  "result_dir": "E:\\mer_fusion_project\\stage2_train_access",
+  "primary_initial_command": "python -B train.py 20260929 0 shared"
+}

@@ -1,0 +1,14 @@
+﻿file,function,line,code,meaning
+stage3_fixed_mask_assignment/common.py,gap,31,def gap(starts):,N → N×8；由起点得到缺失布尔值
+stage3_fixed_mask_assignment/construct.py,construct,73,"slots=np.where(~g)[1].reshape(-1,5)",N×8 掩码筛选局部声音，交付 N×5×769、N×5 原位置及 N×1536 视频
+stage3_fixed_mask_assignment/fit.py,train.load,38,def load(p):,检查五个位置各异、余下三个位置构成一个缺口
+stage3_fixed_mask_assignment/fit.py,train.pack,55,def pack(d):,可见段标准化后按 slots 放回 N×8×769 的零张量
+stage3_fixed_mask_assignment/fit.py,train.pack,58,"x=np.column_stack([a.reshape(len(a),-1),(d[""v""]-vm)/vst])",展平八槽并拼接视频，唯一前向输入 N×7688
+stage3_fixed_mask_assignment/fit.py,train,18,"model=nn.Sequential(nn.Linear(8*769+1536,64),nn.ReLU(),nn.Linear(64,6)).cuda()","Linear(7688,64) → ReLU → Linear(64,6)"
+stage3_fixed_mask_assignment/eval_pair.py,evaluate,41,"if pos<6: x[:,pos:pos+3]=0",历史测试用标准化后的三段置零，六个缺失起点之后另有完整面板
+stage4_mask_prior_correction/prepare_inputs.py,prepare,57,"np.save(panels/f""start{k}.npy"",a[:,[j for j in range(8) if j not in range(k,k+3)]])",已交付的无标签测试文件，每个真实起点 N×5×769
+stage4_mask_prior_correction/score.py,run,58,"x=np.zeros((len(idx),8,769),dtype=""f"");x[:,slots]=(visible-am)/ast",从交付的五段重建八槽，再拼接标准化视频
+stage4_mask_prior_correction/score.py,run,60,raw=np.stack(rows),六个面板各自产生 N×6 的原始 logits；本轮仅核对 A 字段
+stage7_segment_visibility_weighting/infer.py,score,27,z=net(x).mean(1)+videos[t],N×5×769 → N×5×6 → N×6，加上冻结视频 logits
+stage7_segment_visibility_weighting/train.py,fused,9,"return scores.mean(dim=1)+v,scores",音频头只收 x，融合使用 v；参数中无位置或掩码
+stage7_segment_visibility_weighting/prepare.py,weights,64,normalizer=raw.mean();w=raw/normalizer;ws[label]=w,③④均在全部可见段上归一化

@@ -1,0 +1,15 @@
+{
+  "utc": "2026-11-23T00:40:41.672427+00:00",
+  "code": {
+    "eval_prosody.py": "a1c5670089541a05aadc22d33b0364636b5788f8d4990d1c516449021aabee17",
+    "experiment.py": "cc8378e8ecd0b6e2ac4b2cbe063622906f82697d88d95d9c6cffdc7da9314b01",
+    "infer_voice.py": "d15b53ad67aceae7be036ae3ec26c90bf02fe80c787651c1bbe071dd16e54e91",
+    "run.py": "c2f21524368a5c54d1d206827f11fc86c3de0b880b0d496140134578f908fe35",
+    "voice_model.py": "cb44c22c7d071a37eb5b46a46984ba4fe7dfd49999c6797ca7b54b5cad36b576"
+  },
+  "protocol": "152683f8062afeeff5d451d3a190347b20b4ff49cba0f2dc17c65af11695712a",
+  "inputs": "405a567ce86d6b05dff8751ee956871c60a4cf1283a5ad2cc3e1de4dcb4c94f6",
+  "torch": "2.12.1+cu126",
+  "numpy": "1.26.4",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti"
+}

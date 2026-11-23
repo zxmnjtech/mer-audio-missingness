@@ -1,0 +1,18 @@
+# Experiment index · 实验索引
+
+The main paper comparison is in Stage 2 and the EmotionTalk replication. Paths below preserve the original stage names and link to the actual reports. To reproduce the main numbers from a clone, start with the [repository quick start](../README.md).
+
+| Question | Protocol and code | Results or report |
+| --- | --- | --- |
+| 1 · How does a shift in the class–gap association affect the baseline? | [CREMA-D initial experiments](../experiments/cremad_missing_shift_20261121_r1/) | [首轮诊断报告](../experiments/cremad_missing_shift_20261121_r1/report_zh/首轮诊断报告.html) |
+| **2 · What changes when original training audio can be revisited?** | [Training protocol](../experiments/stage2_train_access/protocol.json) · [Training code](../experiments/stage2_train_access/train.py) | [CREMA-D paired results](../experiments/stage2_train_access/analysis/paired.csv) · [RAVDESS paired results](../experiments/stage2_train_access/ravdess_locked/analysis/paired.csv) · [第二阶段报告](../experiments/stage2_train_access/第二阶段诊断报告.html) |
+| 3 · Does the assignment of a permanent gap matter? | [Fixed-mask assignment](../experiments/stage3_fixed_mask_assignment/) | [固定缺口分配报告](../experiments/stage3_fixed_mask_assignment/report_zh/第三阶段固定缺口分配报告.html) |
+| 4 · Can a fixed missing-position prior correction help? | [Correction and evaluation](../experiments/stage4_mask_prior_correction/) | [缺失位置先验校正报告](../experiments/stage4_mask_prior_correction/第四阶段_缺失位置先验校正_实验报告.html) |
+| 5 · Do the findings extend to another head and to energy-dependent gaps? | [Complete follow-up](../experiments/stage5_scope_validation/20261121_185512/) | [Evidence table](../experiments/stage5_scope_validation/20261121_185512/论文证据汇总.csv) · [完整复核报告](../experiments/stage5_scope_validation/20261121_185512/第五阶段完整复核_中文实验报告.html) |
+| 6 · Can unlabelled target video support mechanism estimation? | [Estimator and stopping rules](../experiments/stage6_target_mechanism_adaptation/) | [目标机制估计报告](../experiments/stage6_target_mechanism_adaptation/第六阶段_完整视频目标机制估计_报告.html) |
+| 7 · Does weighting visible segments improve upon equal segment supervision? | [Weighting protocols](../experiments/stage7_segment_visibility_weighting/) | [可见片段加权报告](../experiments/stage7_segment_visibility_weighting/第七阶段_可见片段加权_实验报告.html) |
+| 8 · Can the mask cue be changed while holding encoded sound fixed? | [Forward-input and weight audits](../experiments/stage8_mask_cue_audit/) | [位置提示与权重核查](../experiments/stage8_mask_cue_audit/第八阶段_缺口位置提示与片段权重核查.html) |
+| **External corpus · Does the access comparison replicate under reversal on EmotionTalk?** | [Protocol](../experiments/emotiontalk_external_replication/protocol.json) · [Prior use](../experiments/emotiontalk_external_replication/prior_use.json) | [Three training seeds](../experiments/emotiontalk_external_replication/results/by_seed.csv) · [EmotionTalk 外部复核报告](../experiments/emotiontalk_external_replication/EmotionTalk外部复核报告.md) |
+| Audio heads · Do adjacent segment order or local energy help on CREMA-D? | [Ordered pairs](../experiments/cremad_adjacent_segment_order/) · [Energy head](../experiments/cremad_visible_energy_audio_head/) · [Validation-only gain check](../experiments/cremad_visible_energy_gain_dev/) | [相邻片段顺序报告](../experiments/cremad_adjacent_segment_order/CREMA-D_相邻片段顺序实验报告.md) · [相对声能报告](../experiments/cremad_visible_energy_audio_head/CREMA-D_可见段相对声能实验报告.md) |
+
+The [submission audit](../experiments/paper_audit/) collects the deletion-matched contrasts. HTML reports can be opened from a local clone in a browser. The fifth-stage link points to the completed follow-up. The stage-six [RAVDESS gate](../experiments/stage6_target_mechanism_adaptation/rav_gate.json) records the decision about extending that experiment.

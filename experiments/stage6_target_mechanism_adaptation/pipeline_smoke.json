@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-21T12:19:42.226791+00:00",
+  "passed": true,
+  "model": [
+    731035,
+    20260929
+  ],
+  "oracle_replay_exact": true,
+  "all_methods_finite": true
+}

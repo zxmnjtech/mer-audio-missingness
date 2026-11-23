@@ -1,0 +1,23 @@
+{
+  "utc": "2026-11-21T11:03:24.612576+00:00",
+  "protocol": "01fd2e40a800b0ac64aa2ed817896524b2c708c1ec8fee8575b7693a657dcee8",
+  "code": {
+    "analysis.py": "a2ce36d4e7573e0b8069378ee039970977977c6d9eab86b30dc9448af04f049a",
+    "audit_inputs.py": "5b908dbb94f38daaa1ac12d92e3df458b7f96dd599c0e161ff676f4eacb92abd",
+    "check_results.py": "bfca38ea419f709711be5ed5873173c4bd218ea19e2b473184eeb643e6eef850",
+    "infer.py": "2af20695b4c957173a356637c08bbc55c3db713fed9a3a5c120a954b00281444",
+    "run_full.py": "d0dcdb5604d5066f402f0080aea386c3b979f4c5b01b8b01bbdde9a06a52c8b8",
+    "scope.py": "ce9e7267899ecaa9220e02ab9b52ebdb5ccadcf95c5fc631d558a612941e338e",
+    "train_scope.py": "76cdc63b2b83b6aeabdc69f493ab17e85a5217f1ef0d95f575da7be1f99dbac4"
+  },
+  "source_inventory": "4553029a311f78c84f368cde78ea25710e2d103396841373d651c72a4feaf897",
+  "verified_files": 9120,
+  "original_lock": "2026-11-21T09:45:48.907218+00:00",
+  "previous_results_already_known": true,
+  "original_source_dir": "E:\\mer_fusion_project\\stage5_scope_validation",
+  "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Jun 11 2026, 15:13:20) [MSC v.1942 64 bit (AMD64)]",
+  "torch": "2.12.1+cu126",
+  "numpy": "1.26.4",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti, 16380 MiB, 560.94",
+  "seconds": 4.9037256999872625
+}

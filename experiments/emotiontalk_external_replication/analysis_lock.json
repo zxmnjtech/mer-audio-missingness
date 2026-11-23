@@ -1,0 +1,52 @@
+{
+  "utc": "2026-11-22T13:57:16.156231+00:00",
+  "methods": {
+    "B100": "Full access, uniform redraw, delete 3",
+    "B0": "Permanently fixed three-bin gap, development-selected additional budget",
+    "M0": "Full access, uniform redraw, B0-matched number of deleted bins per clip/epoch",
+    "E": "Independent complete video head"
+  },
+  "contrasts": [
+    [
+      "B100",
+      "B0"
+    ],
+    [
+      "M0",
+      "B0"
+    ],
+    [
+      "B100",
+      "E"
+    ],
+    [
+      "B0",
+      "E"
+    ],
+    [
+      "M0",
+      "E"
+    ]
+  ],
+  "primary": "B100 minus B0; all 3 signs positive and lower 95% endpoint >2 pp",
+  "scoring": "ONLY reverse, eight locked common draws, score six-class Macro-F1 separately per draw; arithmetic mean over draws, then equally over three preassigned seeds. Full access is an access grant, never a clean test input.",
+  "precedence": "design_lock and this analysis lock specify external test. Stale CREMA/RAV test text, unused caps/eta in inherited training defaults are inapplicable here.",
+  "uncertainty": "Paired percentile cluster bootstrap, six test speakers with replacement, all their clips and mask versions; seed 424242, 10000 draws; fixed six-class ontology and zero for a zero denominator. Secondary intervals unadjusted.",
+  "matching": "M0 and B0 match the deletion count in every corresponding epoch and recording, with potentially different removed content; validation early-stopping may choose different epochs. At zero budget B100=M0.",
+  "label_policy": "New test labels used only to construct the synthetic reverse schedule and after prediction freeze to score; no label is input to the inference program.",
+  "input_sha256": {
+    "design.py": "d6bca7e6b2955c426867b565d9cbee44a047de26f727a1659eb2ad57c50e00ff",
+    "construct.py": "92dccc7bc4e592ab120e5f2951c6194d809284857a5b4153d60c67f306db7d3e",
+    "train.py": "5a4e86c96590d6dc0573d30ced08a58b75c37c254f72bd68a51eeeb7739eabbd",
+    "pipeline.py": "2916bb03436e066426ea8356774167629e29912aaf9804dcb8ab96d1f525cfc6",
+    "infer.py": "994d3b2bbf7aa66476f6930ad4e970784186cca087c0617211692228bf7e1969",
+    "score.py": "114ae3b8583603803f8bd1baf337a274fe6621cc89dfec50001507e85c00078f",
+    "design_lock.json": "57e34edd91204a5c3fd61992f512efb1a5ffae0f38cd17b03c0c2125142c36c5",
+    "protocol.json": "c685f8d0ea107ffb8164f301626bf4b13be1357caf888631879f504a8153755c",
+    "prior_use.json": "4ee4a650c9cec26c0208ba20a1cf599acf7ff4c49860ce54ec5b9cb24ca9442b",
+    "split.csv": "44b3b540f56edc53185656235d1889b270c0b3f93a95bc75b4942e3e4a32c0c1",
+    "construction\\split_lock.json": "a6b93530db6b85a9bbc74489175a4271b48866e9c622b9d66828f7b4bf67adcd",
+    "construction\\deliveries.json": "c448bb0c8b57b0d366cfc7f82255404f67ea7422b600a11a5fe13db1eef5992b",
+    "trusted_features\\SUCCESS.json": "fb7675ecbe9f2724d5a6fc0c128bece943ae0400d8e50dcc29d6f8f67e1cf5ca"
+  }
+}

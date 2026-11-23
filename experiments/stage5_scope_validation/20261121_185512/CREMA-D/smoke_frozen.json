@@ -1,0 +1,15 @@
+{
+  "utc": "2026-11-21T11:03:44.586285+00:00",
+  "files": {
+    "20260929_video_linear.npz": "f8f7c69ab505e7dadb73332928f1ae44db6e3b3708c1af74d0d2daf6948b6a97",
+    "731035_20260929_A.npz": "25d50d8dd9cfc996e04031e29f8ce10e2f10b504f9e595171f83e95edd1769c3",
+    "731035_20260929_B.npz": "6d3822cb8275b61280d058cbb2112b5f4970ba9af12270b40701b6cc2155c18c",
+    "731035_20260929_P.npz": "ca844157b136847325c3fa3265e872c6db284575d8b00b4bea07324003a13885",
+    "731035_20260929_S.npz": "71b8e3cd1f0b8c713660a4feeb3e6de1ed93b1179bdcb72487a3fc957be1142a"
+  },
+  "video_reference": {
+    "E:\\mer_fusion_project\\stage4_mask_prior_correction\\CREMA-D\\scores\\video_20260929.npz": "ea78930402089e856c2bc28c18c505bef832bd7bba966aec3bc6a96dfdc8c3ae",
+    "E:\\mer_fusion_project\\stage4_mask_prior_correction\\CREMA-D\\scores\\video_20260930.npz": "9522c3f4d007fb3e6f39b6daf1dfde2edd55d88ea7a27b02cd4afe01feb8d274",
+    "E:\\mer_fusion_project\\stage4_mask_prior_correction\\CREMA-D\\scores\\video_20261001.npz": "93e11c4e25575454247aa6bd41be5e7d2e4564763c1b09089b77728d204628bb"
+  }
+}

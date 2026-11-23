@@ -1,0 +1,10 @@
+﻿mask,training,n_historical_matches,logit_max_error,probability_max_error,first_layer_width,standalone_cue,intervention_status
+731035,20260929,8736,0.0,0.0,7688,False,undefined
+731035,20260930,8736,0.0,0.0,7688,False,undefined
+731035,20261001,8736,0.0,0.0,7688,False,undefined
+731036,20260929,8736,0.0,0.0,7688,False,undefined
+731036,20260930,8736,0.0,0.0,7688,False,undefined
+731036,20261001,8736,0.0,0.0,7688,False,undefined
+731037,20260929,8736,0.0,0.0,7688,False,undefined
+731037,20260930,8736,0.0,0.0,7688,False,undefined
+731037,20261001,8736,0.0,0.0,7688,False,undefined

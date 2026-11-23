@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-22T14:42:24.490254+00:00",
+  "code_sha256": {
+    "evaluate_order.py": "3f5b4d21b67f4e9d37dbd9d3e5310076227ac11352c04abaebfa8e9d447f19a7",
+    "fit_pair.py": "4f141e4810b531be1690ad20fc53410c83e281b2a868cbe64570f80274b8b26d",
+    "lock_pairs.py": "3cb5fe3ad45ed901521ed5bbfbb667a748dd7ca9f7c5ced98eda581d942c8963",
+    "order_core.py": "5fc75b841b4730cd247cb2b57efd10df3cef3a6dc1d418396af4d4b4561a523e",
+    "predict.py": "7b634e988d134f419c9397158df54bee01f40b34d840b7cc05b4f83682c303e6",
+    "report.py": "cfe79024e316d33630b70fa2621861add207967fbadc5dbab9b242d3b60def08",
+    "run_order.py": "fd0e066be7817887f04bd1e6f64a23cb16d1b97ed8fb7cb1c3ae5743e85c6649"
+  },
+  "protocol_sha256": "60167f3c532d441dc460a52e12afbca2685dd1f870d8b944e380e994a62d81a7",
+  "sources_sha256": "4d7a7d9de7205f66fbc646b50dff367cfb758a57d08c74dff589a1095e0d68a1",
+  "roles": {
+    "test": {
+      "recordings": 1456,
+      "speakers": 18
+    },
+    "train": {
+      "recordings": 4485,
+      "speakers": 55
+    },
+    "val": {
+      "recordings": 1468,
+      "speakers": 18
+    }
+  },
+  "truth_hash_inherited_unopened": true,
+  "numpy": "1.26.4",
+  "torch": "2.12.1+cu126",
+  "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Jun 11 2026, 15:13:20) [MSC v.1942 64 bit (AMD64)]"
+}

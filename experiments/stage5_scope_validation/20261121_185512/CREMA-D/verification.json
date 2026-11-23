@@ -1,0 +1,29 @@
+{
+  "utc": "2026-11-21T11:05:27.416486+00:00",
+  "pairs": 9,
+  "test_speakers": 18,
+  "test_recordings": 1456,
+  "lambda_zero_exact": true,
+  "max_historical_MacroF1_UAR_error": 0.0,
+  "max_probability_identity_error": 7.771561172376096e-16,
+  "independently_replayed_CI": {
+    "B-A": [
+      0.07962341302520355,
+      0.10662289468771918
+    ],
+    "A_fixed-A": [
+      0.05981138514590097,
+      0.08105831087438405
+    ],
+    "P-S": [
+      0.0017775764431295054,
+      0.01394318763681285
+    ],
+    "S_fixed-S": [
+      -0.0009796632202866244,
+      0.0025124574800368085
+    ]
+  },
+  "smoke_panels": [],
+  "seconds": 0.9106570000294596
+}

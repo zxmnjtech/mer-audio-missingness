@@ -1,0 +1,50 @@
+{
+  "dataset": "CREMA-D historical paired set; exploratory, previous outcomes informed design",
+  "assignment": [
+    731035,
+    731036,
+    731037
+  ],
+  "training": [
+    20260929,
+    20260930,
+    20261001
+  ],
+  "classes": [
+    "ANG",
+    "DIS",
+    "FEA",
+    "HAP",
+    "NEU",
+    "SAD"
+  ],
+  "roles": "same historical train/validation/test, no actor overlap, shared label-independent fixed-gap validation panel (417301, balanced starts within class)",
+  "head": "shared segment MLP 769->64 ReLU->6, no slot or mask feature. No position embeddings, fine-tuning or augmentation.",
+  "fusion": "mean of five raw segment logits plus frozen, training-seed-matched independent video raw logits; both unit coefficients",
+  "primary": "paired Macro-F1 on historical balanced six-start test panel: segment-equal and segment-record",
+  "secondary": "equal-sentence isolates weak supervision, record-equal descriptive; all arms versus matched independent video and historical stage4 A + fixed correction",
+  "weights": "G2=1; G3=(1/6)/(n[y,m]/n[y]); G4=rvis[j]/(v[y,j]/n[y]). Count each recording once for start, each of its unique visible slots once per position. Empirical, unsmoothed, no clipping. Global mean one separately using ALL observed train segments. Absent support is reported, no fabricated observations or infinite weights used; margins potentially unmatched if support absent.",
+  "loss": "sentence CE unweighted in all arms; auxiliary uses audio-only segment logits against utterance class; ordinary mean of weighted losses over batch times five, no per-utterance or per-batch self-normalization",
+  "fixed_arch_training": "AdamW weight decay .001, batch 256, near-equal minibatches, train-only segment mean/SD floor 1e-5. Same init and orders across arms; normalized whole-pair training moments.",
+  "dev_grid": {
+    "mask": 731035,
+    "train": 20260929,
+    "lr": [
+      0.0003,
+      0.001
+    ],
+    "epochs": [
+      6,
+      12
+    ],
+    "positive_aux": [
+      0.25,
+      1.0
+    ],
+    "select": "maximize equal-weight mean of four validation fused Macro-F1s; one common lr/epoch and one positive auxiliary coefficient for G2-4. Ties: fewer epochs, smaller LR then smaller coefficient. G1 evaluated once per lr/epoch. No test selection."
+  },
+  "inference": "6 starts separately then equal mean. Historical 8 draws per keep/unlink/reverse. Worst per repeat and metric across 3 stress conditions, recompute within each bootstrap draw.",
+  "uncertainty": "10000 paired test-speaker bootstrap draws; historical multiplicities, seed 424242; all clips, versions and fits shared, nonlinear metric per start/draw then average, within-repeat difference then nine equal weights. Conditional on fixed training realizations. Nominal 95% percentile CIs without multiple testing adjustment.",
+  "decision": "stable superiority on one comparison requires 9/9 positive and speaker interval lower bound >0. Segment weights require BOTH primary comparisons to satisfy it; otherwise stop.",
+  "weak_supervision": "use equal-sentence with same directional rule; report uncertainty rather than interpreting intervals across zero as equivalence"
+}

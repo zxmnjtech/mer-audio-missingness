@@ -1,0 +1,45 @@
+{
+  "assignment_seeds": [
+    731035,
+    731036,
+    731037
+  ],
+  "training_seeds": [
+    20260929,
+    20260930,
+    20261001
+  ],
+  "datasets": [
+    "CREMA-D",
+    "RAVDESS"
+  ],
+  "training": {
+    "CREMA-D": {
+      "lr": 0.001,
+      "epochs": 6
+    },
+    "RAVDESS": {
+      "lr": 0.001,
+      "epochs": 11
+    }
+  },
+  "batch": 256,
+  "wd": 0.001,
+  "source_rule": "fixed-gap ERM hyperparameters previously chosen at the historical first seed of each dataset; fixed for entire grid",
+  "validation": "one independent location-balanced fixed mask per validation clip, seed 417301, both arms same; diagnostic only, no reselection",
+  "A": "stage 1 sample_starts keep, same as stage 2 initial assignment; reapply three predeclared seeds",
+  "B": "condition on the exact A column totals, balance six starts within each class to floor/ceil; random cyclic table and uniform within-class permutation, seed sequence [assignment_seed,33]",
+  "masks": "permanent three contiguous missing bins out of eight, six starts; ship only five visible independent WavLM vectors",
+  "primary_panel": "six; score the 6 complete recording panels separately then equal-weight; Macro-F1 and UAR on the six classes",
+  "worst": "per repeat, per arm, per metric minimum over keep/unlink/reverse after draw averaging; recompute minima in every bootstrap",
+  "contrasts": [
+    "B-A balanced",
+    "B-A worst",
+    "A-video and B-video"
+  ],
+  "supplement": "historical keep/unlink/reverse, 8 draws each; complete is auxiliary",
+  "inference": "within each paired repeat calculate contrast; equal-weight all 9. 10000 paired test-speaker percentiles seed 424242, all recordings, mask versions, arms and training fits co-resampled",
+  "seed_variation": "report all 9 differences and marginal means across each other seed axis; descriptive SD of level means, no combined pseudo-N",
+  "stable": "for a metric, all nine paired differences positive and speaker CI lower limit above zero; evaluate each corpus separately. Balance effect and video benefit distinct.",
+  "scope": "CREMA-D exploratory; RAVDESS prior stage 2 informed design, prospectively locked follow-up"
+}

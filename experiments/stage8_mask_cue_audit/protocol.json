@@ -1,0 +1,35 @@
+{
+  "utc": "2026-11-22T11:49:10.177836+00:00",
+  "project": "E:\\mer_fusion_project",
+  "dataset": "CREMA-D",
+  "masks": [
+    731035,
+    731036,
+    731037
+  ],
+  "seeds": [
+    20260929,
+    20260930,
+    20261001
+  ],
+  "n": 1456,
+  "actors": 18,
+  "classes": [
+    "ANG",
+    "DIS",
+    "FEA",
+    "HAP",
+    "NEU",
+    "SAD"
+  ],
+  "primary": "argmax flip fraction. Equal mean of the five other starts and six true starts within recording; paired speaker percentile CI.",
+  "secondary": "absolute/signed class probability change, total variation, correct-to-incorrect and reverse per all paired trials, and equally averaged start/alternative Macro-F1 difference",
+  "gate": "If position exists only in zero layout or acoustic selection, A intervention undefined; report NA and never repack sounds into alternative slots.",
+  "replay": "no output correction; compare every hard prediction to Stage 3 six gap panels and raw logits / probabilities to Stage 4 A",
+  "control": "Stage 7 arm 4, all nine matched checkpoints. Six true starts, five alternative metadata values per recording, then restore true metadata. Same tensors.",
+  "bootstrap": "10000 paired speaker draws, historical seed 424242, equal weight over nine checkpoints. Conditional on fixed models/panels.",
+  "code_sha256": {
+    "audit.py": "d5a06042f16bbe0cc7ffe768849e71707d03ff9591af686db713c8d23c451ac7"
+  },
+  "inputs_hash": "24a94cbea8178bc59e92afe0c05a5f87e2c1c2b6b74d5175341dd3b71ed4da38"
+}

@@ -1,7 +1,50 @@
 # Access to Complete Training Audio Shapes Robustness to Synthetic Missingness Shifts in Audiovisual Emotion Recognition
 
-本仓库保存视听情绪识别研究的投稿前快照。下载 [完整研究快照（ZIP）](mer-audio-missingness-5b6e3d9.zip) 并解压，打开其中的 `README.md` 即可按实验阶段浏览源码、协议、中文报告、逐种子汇总和置信区间。
+[中文复现说明](docs/README.zh-CN.md)
 
-快照包含 409 个文件，来自 Git 提交 `5b6e3d93c16b5282e6eb3dd925d0d9786310fc9d`。ZIP 的 SHA-256 为 `4cf02409ca87a32d4f803cb999e0b59b43925237c81edbf980fd357da95d16e8`。原始视听语料、特征缓存、模型权重及逐条预测保存在本地。
+**中文导读** · 本仓库研究同一条训练录音的缺口永久保留与允许重新遮挡时，视听情绪识别性能如何随测试缺失机制变化。按下面三条 Python 命令，可在 CPU 上核验历史文件、复算三个语料的主结果，并重算按说话人配对的 95% 区间。[实验索引](docs/EXPERIMENTS.md)按问题列出代码、数据表及中文报告。
 
-在人工构造的类别与缺口位置关联反转条件下，逐录音、逐轮匹配删除段数后，完整训练原音可重新遮挡相对永久缺失的 Macro-F1 差为 CREMA-D +14.96、RAVDESS +19.27、EmotionTalk +12.37 个百分点。关联保持时，前两库对应差值为 −5.67 和 −5.22 点。EmotionTalk 只复核了反转条件。
+We compare two training conditions on the same recordings. One can revisit the original audio and redraw the gap. The other permanently loses the initially removed sound. We match the number of deleted segments for each recording and training epoch. Each corpus has its own speaker-independent train, validation and test sets.
+
+## Reproduce the main comparison
+
+Clone with a GitHub account that has access and run these commands from the repository root. The integrity check and point estimates use only the Python standard library. Python 3.10 was used to verify the release.
+
+```shell
+git clone https://github.com/zxmnjtech/mer-audio-missingness.git
+cd mer-audio-missingness
+python scripts/verify_archive.py
+python scripts/reproduce_main.py
+```
+
+To recompute the intervals, install the analysis dependency into a Python 3.10 or 3.11 environment. This calculation runs on CPU and uses the bundled speaker-level confusion counts.
+
+```shell
+python -m pip install -r requirements-repro.txt
+python scripts/reproduce_main.py --bootstrap --output reproduced/main.csv
+```
+
+The CSV contains a paired difference for each of the three training seeds, their mean and a 95% interval. The default run reads the interval endpoints from the archived tables. The bootstrap run recomputes them using 10,000 paired speaker samples and checks all five intervals against those tables. [Counts and scoring protocol](results/reproducibility/README.md)
+
+## Expected results
+
+Macro-F1 difference in **percentage points**, calculated as full training-audio access with deletion counts matched (M0) minus permanent initial loss (B0). Reversal and preservation describe the synthetic association between emotion class and gap position.
+
+| Corpus | Test speakers / recordings | Association reversed, mean [95% CI] | Association preserved, mean |
+| --- | ---: | ---: | ---: |
+| CREMA-D | 18 / 1,456 | +14.96 [13.48, 16.62] | −5.67 |
+| RAVDESS | 8 / 352 | +19.27 [14.67, 23.31] | −5.22 |
+| EmotionTalk | 6 / 3,543 | +12.37 [10.19, 13.52] | Only reversal was evaluated |
+
+The gaps are synthetic. Matching the deletion count still allows the two training conditions to retain different sounds. The intervals are conditional on the fitted models and test masks. EmotionTalk's six test speakers belong to two connected dialogue groups, and the corpus had been used in earlier research.
+
+## Repository guide
+
+| If you want to… | Start here |
+| --- | --- |
+| Recompute the main numbers and inspect their inputs | [Scoring script](scripts/reproduce_main.py) · [Reference CSV](results/main_comparison.csv) · [Speaker-level counts and provenance](results/reproducibility/README.md) |
+| Find the code, protocols and reports for a particular experiment | [Experiment index / 实验索引](docs/EXPERIMENTS.md) |
+| Replay inference or retrain with the original assets | [Data, access restrictions, versions and historical commands](docs/REPRODUCING.md) |
+| Inspect the original evidence or download the first snapshot | [Expanded historical files](experiments/) · [Initial ZIP and checksum](archive/README.md) |
+
+The numerical reproduction above starts from aggregate evaluation counts. Replaying the frozen heads or refitting the models additionally requires the licensed media, split manifests, frozen feature caches and other inputs identified in the guide. The study uses eight local audio segments, with three adjacent segments removed and the full video retained.

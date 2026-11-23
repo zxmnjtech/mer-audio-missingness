@@ -1,0 +1,69 @@
+{
+  "utc": "2026-11-22T14:00:21.119281+00:00",
+  "seconds": 0.9517145000281744,
+  "unique_actor_weight_vectors": 450,
+  "verified_all_10000_bootstraps_all_conditions_from_per_record_predictions": true,
+  "max_absolute_discrepancy": 0.0,
+  "verified_primary_ci": [
+    0.0951711758590899,
+    0.13960007896315627
+  ],
+  "across_split_duplicate_sha256_counts": {
+    "audio_sha": 0,
+    "video_feature_sha": 0
+  },
+  "manifest_total": 17589,
+  "all_speakers_and_dialogues_and_groups_disjoint": true,
+  "historical_lr_and_epoch_examples": {
+    "B01_audio": {
+      "lr": 0.0003,
+      "epoch": 3
+    },
+    "B02_full": {
+      "lr": 0.001,
+      "epoch": 4
+    },
+    "B02_face": {
+      "lr": 0.0003,
+      "epoch": 3
+    },
+    "B05_concat_full": {
+      "lr": 0.0003,
+      "epoch": 3
+    },
+    "B05_concat_face": {
+      "lr": 0.0003,
+      "epoch": 4
+    }
+  },
+  "construction_commands": [
+    [
+      "D:\\Anaconda\\envs\\mer\\python.exe",
+      "-B",
+      "E:\\mer_fusion_project\\emotiontalk_external_replication\\design.py"
+    ],
+    [
+      "D:\\Anaconda\\envs\\mer\\python.exe",
+      "-B",
+      "E:\\mer_fusion_project\\emotiontalk_external_replication\\construct.py",
+      "manifest"
+    ],
+    [
+      "D:\\Anaconda\\envs\\mer\\python.exe",
+      "-B",
+      "E:\\mer_fusion_project\\emotiontalk_external_replication\\construct.py",
+      "extract"
+    ],
+    [
+      "D:\\Anaconda\\envs\\mer\\python.exe",
+      "-B",
+      "E:\\mer_fusion_project\\emotiontalk_external_replication\\construct.py",
+      "deliver"
+    ]
+  ],
+  "environment_paths": [
+    "E:\\mer_fusion_project\\emotiontalk_external_replication",
+    "D:\\Anaconda\\envs\\mer\\python.exe"
+  ],
+  "hash_of_verifier": "8e4c8660711e16b3e96553becfd07d54a192241e25d8a74ed121210aaeba8de9"
+}

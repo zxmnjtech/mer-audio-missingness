@@ -1,0 +1,3 @@
+{"start_utc":"2026-11-22T13:57:16.0546727Z","end_utc":"2026-11-22T13:58:18.5941815Z","program":"D:\\Anaconda\\envs\\mer\\python.exe","script":"E:\\mer_fusion_project\\emotiontalk_external_replication\\pipeline.py","arguments":[],"exit_code":0}
+{"start_utc":"2026-11-22T13:58:18.6192671Z","end_utc":"2026-11-22T13:58:23.2634617Z","program":"D:\\Anaconda\\envs\\mer\\python.exe","script":"E:\\mer_fusion_project\\emotiontalk_external_replication\\infer.py","arguments":[],"exit_code":0}
+{"start_utc":"2026-11-22T13:58:23.2655836Z","end_utc":"2026-11-22T13:58:24.4834338Z","program":"D:\\Anaconda\\envs\\mer\\python.exe","script":"E:\\mer_fusion_project\\emotiontalk_external_replication\\score.py","arguments":[],"exit_code":0}

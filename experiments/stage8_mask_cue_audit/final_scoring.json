@@ -1,0 +1,28 @@
+{
+  "n": 1456,
+  "actors": [
+    1008,
+    1009,
+    1012,
+    1017,
+    1022,
+    1029,
+    1039,
+    1043,
+    1046,
+    1052,
+    1064,
+    1067,
+    1070,
+    1079,
+    1081,
+    1084,
+    1085,
+    1088
+  ],
+  "resamples": 10000,
+  "A_intervention": "not identifiable: no standalone model input",
+  "predicted_A": 78624,
+  "control_alternative_predictions": 393120,
+  "labels_read_only_after_freeze": true
+}

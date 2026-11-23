@@ -1,0 +1,122 @@
+{
+  "datasets": [
+    "CREMA-D",
+    "RAVDESS"
+  ],
+  "classes": [
+    "ANG",
+    "DIS",
+    "FEA",
+    "HAP",
+    "NEU",
+    "SAD"
+  ],
+  "assignment_seeds": [
+    731035,
+    731036,
+    731037
+  ],
+  "train_seeds": [
+    20260929,
+    20260930,
+    20261001
+  ],
+  "experiment1": {
+    "arms": [
+      "A",
+      "A_fixed",
+      "B",
+      "video_linear"
+    ],
+    "structure": "single affine softmax on identical frozen input",
+    "training": "same LR x epoch candidates per head per repeat, raw val MacroF1; tie: fewer epochs, then lower LR; use best checkpoint; independent video once per training seed",
+    "validation": "third-stage val.npz: seed 417301, fixed five visible slots, starts balanced within label, shared across A/B/video",
+    "learning_rates": [
+      0.0001,
+      0.0005
+    ],
+    "epochs": [
+      4,
+      10
+    ],
+    "prior": "A training count once per row; alpha=lambda=T=1; A validation never corrected",
+    "panels": [
+      "six",
+      "keep",
+      "unlink",
+      "reverse"
+    ]
+  },
+  "experiment2": {
+    "arms": [
+      "S",
+      "S_fixed",
+      "P",
+      "video_mlp"
+    ],
+    "prior": "A and S independently: once per training recording at its initial start; smoothing=1, strength=1, T=1; no tuning. For S the source mask depends on content",
+    "structure": "original third-stage MLP",
+    "train": "one +2 draw per recording per allocation seed; permute donor recordings via random cycle without self-donors, may retain same start",
+    "params": "original stage3 LR .001, epochs 6 CREMA-D / 11 RAVDESS, diagnostic fixed uniform validation; no new selection",
+    "beta": {
+      "high": 2,
+      "uniform": 0,
+      "low": -2
+    },
+    "uniform_mix": 0.2,
+    "epsilon": 1e-12,
+    "within_clip_sd_floor": 1e-06,
+    "variance_ddof": 0,
+    "sampling": "one common uniform per example/draw across the three beta conditions; inverse CDF",
+    "boundary": "mono 16k f32le, floor(length/8) bins, ignore 0-7 trailing samples. float64 window SSE/(3*bin_samples); natural log; if sd<=floor uniform",
+    "validation_seed": 417302,
+    "test_seed": 519203,
+    "draws": 8,
+    "panels": [
+      "six",
+      "high",
+      "uniform",
+      "low"
+    ],
+    "train_rng": "SeedSequence([mask_seed, 501]) for S, [mask_seed,502] for P, default_rng, sorted historical IDs",
+    "test_rng": "SeedSequence([519203,draw]); shared across all fitted models; same ordered test recordings",
+    "evaluation": "S/P and independent historical MLP video on same test masks"
+  },
+  "optimizer": "AdamW, no class weights, weight_decay=.001, batch 256, permutation(seed+111), equal near-sized minibatches, no augmentation",
+  "stats": "per recording balanced test covers all six starts; metric per start or draw then mean, per repeat then equal mean of nine; 10000 paired speaker clusters, seed 424242, percentile 95%; min F1/UAR or max losses inside every resample and repeat",
+  "targets": {
+    "linear": [
+      "B-A",
+      "A_fixed-A",
+      "A-video_linear",
+      "A_fixed-video_linear",
+      "B-video_linear"
+    ],
+    "signal": [
+      "P-S",
+      "S_fixed-S",
+      "S-video_mlp",
+      "S_fixed-video_mlp",
+      "P-video_mlp"
+    ]
+  },
+  "primary": {
+    "linear": "B-A / six / MacroF1",
+    "signal": "P-S / six / MacroF1"
+  },
+  "secondary": "all other comparisons, including fixed-original and fusion-video; nominal 95% CIs, no multiplicity control; stability requires nine positive and a positive lower limit",
+  "history": "Previous stage5 already evaluated these data. Revised primary designations follow the complete instruction, not a claim of preregistration before original results. S_fixed is new. Same recordings, splits, masks, fits and hyperparameters. First replay one CREMA-D training pair of each experiment, then reuse remaining frozen heads and re-evaluate all nine.",
+  "scope": "both databases previously informed design; no adaptive expansion",
+  "metrics": [
+    "MacroF1",
+    "UAR",
+    "ANG",
+    "DIS",
+    "FEA",
+    "HAP",
+    "NEU",
+    "SAD",
+    "NLL",
+    "Brier"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "utc": "2026-11-22T14:42:25.030864+00:00",
+  "rows": [
+    {
+      "name": "train_731035",
+      "rows": 4485,
+      "start_counts": [
+        748,
+        747,
+        747,
+        747,
+        748,
+        748
+      ],
+      "sha256": "cb1a346327ddb7dbd8165f8db71e35e0fa181b3b2eab175e913a0e0645a1781b"
+    },
+    {
+      "name": "train_731036",
+      "rows": 4485,
+      "start_counts": [
+        748,
+        747,
+        747,
+        747,
+        748,
+        748
+      ],
+      "sha256": "d6831c6a5e53c55be337bee8d4e308b1fe40896712e4f13b031ae782894d1a29"
+    },
+    {
+      "name": "train_731037",
+      "rows": 4485,
+      "start_counts": [
+        748,
+        747,
+        747,
+        747,
+        748,
+        748
+      ],
+      "sha256": "062e16e8d357677356b3f5f3779cc6a1b0186b0b4f866073ff21c0e1f357a7cb"
+    },
+    {
+      "name": "val",
+      "rows": 1468,
+      "start_counts": [
+        245,
+        245,
+        245,
+        245,
+        244,
+        244
+      ],
+      "sha256": "2e3542ad2c5b9edf86eb2d67bed57949284c65607ad7e70f4710f97da44a7f09"
+    },
+    {
+      "name": "test_0",
+      "rows": 1456,
+      "start_counts": [
+        1456,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "5c852c8913a5316d7d590d2129c6efa146ec11b435796aee58d48a522ce3b8bb"
+    },
+    {
+      "name": "test_1",
+      "rows": 1456,
+      "start_counts": [
+        0,
+        1456,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "488760544ce15e63423fcda66d855044b78341e1376709bd5cf2e8448501575d"
+    },
+    {
+      "name": "test_2",
+      "rows": 1456,
+      "start_counts": [
+        0,
+        0,
+        1456,
+        0,
+        0,
+        0
+      ],
+      "sha256": "91b61e54e78fcff1aec7dad8744cf6443a39797ee86ff04b37ae4e13fb495ce4"
+    },
+    {
+      "name": "test_3",
+      "rows": 1456,
+      "start_counts": [
+        0,
+        0,
+        0,
+        1456,
+        0,
+        0
+      ],
+      "sha256": "d2ff4d59dd6d6e7cf34c9dbc884b5acdff01fe42b15e0d168d1f243c28549696"
+    },
+    {
+      "name": "test_4",
+      "rows": 1456,
+      "start_counts": [
+        0,
+        0,
+        0,
+        0,
+        1456,
+        0
+      ],
+      "sha256": "a878b973f9b4aae6718736cfc6ad61852e96984115044332a1dc0f396c23cea0"
+    },
+    {
+      "name": "test_5",
+      "rows": 1456,
+      "start_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1456
+      ],
+      "sha256": "8b7a94391d188848d82b3b021e0ed99cdb01a2633ae956cca9e581bf0f9ae451"
+    }
+  ],
+  "options_per_gap": [
+    3,
+    1,
+    2,
+    2,
+    1,
+    3
+  ],
+  "constructor_inputs": [
+    "idx",
+    "slots"
+  ],
+  "seed": 15827
+}

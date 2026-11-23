@@ -1,0 +1,53 @@
+{
+  "classes": [
+    "ANG",
+    "DIS",
+    "FEA",
+    "HAP",
+    "NEU",
+    "SAD"
+  ],
+  "preferred_early": [
+    "ANG",
+    "DIS",
+    "FEA"
+  ],
+  "conditional_strength": 0.8,
+  "global_early": "floor(N/2)",
+  "segments": 8,
+  "missing_consecutive": 3,
+  "test_draws": 8,
+  "val_draws": 3,
+  "test_rng": 97123,
+  "val_rng": 18123,
+  "train_seeds": [
+    20260929,
+    20260930,
+    20261001
+  ],
+  "head": "flatten 8 independent standardized audio slots + full video; Linear-64-ReLU-Linear-6",
+  "epochs": 12,
+  "batch": 256,
+  "lr": 0.001,
+  "wd": 0.001,
+  "dro_etas": [
+    0.01,
+    0.1
+  ],
+  "selection": "maximize worst validation Macro-F1 of 3 mean-draw conditions; earliest epoch then first eta on ties; mask uses keep",
+  "primary": "ERM keep minus reverse Macro-F1",
+  "secondary": "UAR, unlink, method + modality comparisons",
+  "stability": "all 3 seed differences positive and paired actor percentile 95% CI above zero",
+  "practical_tolerance_pp": 2,
+  "scope": "illustrative tolerance: upper 95% limit of keep-change drop <=2pp on BOTH metrics, both changes",
+  "bootstrap_seed": 424242,
+  "bootstrap_reps": 10000,
+  "methods": [
+    "ERM",
+    "Random",
+    "GroupDRO",
+    "Mask",
+    "Video",
+    "AudioRandom"
+  ]
+}

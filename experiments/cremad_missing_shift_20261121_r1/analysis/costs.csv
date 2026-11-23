@@ -1,0 +1,4 @@
+seed,seconds,peak_allocated_MiB,peak_reserved_MiB,command
+20260929,5.191698600014206,296.6220703125,354.0,D:\Anaconda\envs\mer\python.exe -B E:\mer_fusion_project\cremad_missing_shift_20261121_r1\experiment_v2.py --seed 20260929
+20260930,5.1904914000188,296.6220703125,354.0,D:\Anaconda\envs\mer\python.exe -B E:\mer_fusion_project\cremad_missing_shift_20261121_r1\experiment_v2.py --seed 20260930
+20261001,5.192135799967218,296.6220703125,354.0,D:\Anaconda\envs\mer\python.exe -B E:\mer_fusion_project\cremad_missing_shift_20261121_r1\experiment_v2.py --seed 20261001

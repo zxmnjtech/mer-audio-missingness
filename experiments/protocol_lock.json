@@ -1,0 +1,22 @@
+{
+  "archive_note": "Research-specific excerpt of upstream budget. Verify the upstream hash for exact historical reproduction.",
+  "upstream_sha256": "192a71485e1b04b06384f82c6ace8885ecd3a33c165c6a1400831c701bf49e5b",
+  "budget": {
+    "training_seeds": [
+      20260929,
+      20260930,
+      20261001
+    ],
+    "experts": {
+      "batch": 256,
+      "class_weights": "from current expert-fit subjects only",
+      "earlystop_metric": "unweighted CE on inner earlystop subjects",
+      "earlystop_min_improvement": 1e-05,
+      "earlystop_patience": 3,
+      "learning_rate": 0.001,
+      "max_epochs": 12,
+      "optimizer": "AdamW",
+      "weight_decay": 0.001
+    }
+  }
+}

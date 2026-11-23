@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-21T09:17:31.203990+00:00",
+  "verified_probability_cells": true,
+  "max_probability_difference": 7.771561172376096e-16,
+  "replayed_primary_ci": [
+    0.04978582508016086,
+    0.06714388596349455
+  ],
+  "nll_brier_separately_checked": true,
+  "seconds": 0.21249679999891669
+}

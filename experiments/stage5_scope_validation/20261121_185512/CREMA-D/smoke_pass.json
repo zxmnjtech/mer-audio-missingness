@@ -1,0 +1,61 @@
+{
+  "utc": "2026-11-21T11:03:45.401222+00:00",
+  "pairs": 1,
+  "test_speakers": 18,
+  "test_recordings": 1456,
+  "lambda_zero_exact": true,
+  "max_historical_MacroF1_UAR_error": 5.551115123125783e-17,
+  "max_probability_identity_error": 6.661338147750939e-16,
+  "independently_replayed_CI": {},
+  "smoke_panels": [
+    {
+      "experiment": "linear",
+      "panel": "six",
+      "MacroF1": 0.5763162269650786,
+      "UAR": 0.5941982625782316
+    },
+    {
+      "experiment": "linear",
+      "panel": "keep",
+      "MacroF1": 0.7150018630820764,
+      "UAR": 0.7194849421063394
+    },
+    {
+      "experiment": "linear",
+      "panel": "unlink",
+      "MacroF1": 0.5905828062848798,
+      "UAR": 0.5958647986483196
+    },
+    {
+      "experiment": "linear",
+      "panel": "reverse",
+      "MacroF1": 0.4621586579575421,
+      "UAR": 0.46716385509344593
+    },
+    {
+      "experiment": "signal",
+      "panel": "six",
+      "MacroF1": 0.6527086695168817,
+      "UAR": 0.6606258020112101
+    },
+    {
+      "experiment": "signal",
+      "panel": "high",
+      "MacroF1": 0.6676671598156717,
+      "UAR": 0.6739858733560002
+    },
+    {
+      "experiment": "signal",
+      "panel": "uniform",
+      "MacroF1": 0.6505843990244895,
+      "UAR": 0.6576420773092561
+    },
+    {
+      "experiment": "signal",
+      "panel": "low",
+      "MacroF1": 0.6278678249025881,
+      "UAR": 0.6377301416420085
+    }
+  ],
+  "seconds": 0.16226459998870268
+}

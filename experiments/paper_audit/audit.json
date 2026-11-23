@@ -1,0 +1,42 @@
+{
+  "n": 1456,
+  "n_speakers": 18,
+  "votes_per_clip_range": [
+    7,
+    11
+  ],
+  "tied_av_pluralities": 79,
+  "positive_pairs": 9,
+  "python": "3.10.20",
+  "command": [
+    "D:\\Anaconda\\envs\\mer\\python.exe",
+    "outputs\\投稿前复核_20261122\\check_vote_support.py",
+    "--project",
+    "E:\\mer_fusion_project",
+    "--cremad",
+    "E:\\dataset\\CREMA-D",
+    "--out",
+    "outputs\\投稿前复核_20261122"
+  ],
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "inputs_sha256": {
+    "E:\\mer_fusion_project\\stage3_fixed_mask_assignment\\CREMA-D\\audit\\split.csv": "b798cf754efe2ddc6c1919b0139bb05853359cabb79d84b454380c665b8c7ee9",
+    "E:\\mer_fusion_project\\stage3_fixed_mask_assignment\\common.py": "fa6f046ebd2c365ffa666077108e463e8b75f4487dad8bdd726caf85c7d2435c",
+    "E:\\mer_fusion_project\\stage3_fixed_mask_assignment\\protocol.json": "de56711c9557cc8f4e2b31623ccd0eb46ef133aba090a702d3546e5262907a04",
+    "E:\\mer_fusion_project\\stage4_mask_prior_correction\\CREMA-D\\analysis\\cluster_draws.npz": "91ebc22fa73a63854814090b040c7c061392aad4ed955e3635824eaab929b429",
+    "E:\\dataset\\CREMA-D\\summarizeVotes.r": "ccd211990899ff54c94b46f3c950f772046320d8706cf1153bd6f4218fccefc5",
+    "E:\\dataset\\CREMA-D\\processedResults\\summaryTable.csv": "1ea0e13d98853d920c7c51e69a72ba5ba42018f85a9b89b8b2cc1b53c1aa56a9",
+    "E:\\dataset\\CREMA-D\\processedResults\\tabulatedVotes.csv": "c60d886c12037306241d51af95ca44539d5b9620762b28a3f50f9c9623dcb18e",
+    "E:\\mer_fusion_project\\stage4_mask_prior_correction\\source_sha256.json": "ee051de314e3de8a7e3efe1c753f09f595130a76876b815873663c41af8d5bef",
+    "E:\\mer_fusion_project\\stage3_fixed_mask_assignment\\CREMA-D\\predictions\\731035_20260929\\predictions.npz": "756b810f4be410f7b4e228a0ada25a56002af06bc08eefc28d0a42de50bb7570",
+    "E:\\mer_fusion_project\\stage3_fixed_mask_assignment\\CREMA-D\\predictions\\731035_20260930\\predictions.npz": "7dcf9ea7583b9a75fac4507105c8c950233c189522258f01da4abb833194d21a",
+    "E:\\mer_fusion_project\\stage3_fixed_mask_assignment\\CREMA-D\\predictions\\731035_20261001\\predictions.npz": "9c627fcb472814a386c03c319618e2cb43841f46f2b27c0cbea6a1737635032a",
+    "E:\\mer_fusion_project\\stage3_fixed_mask_assignment\\CREMA-D\\predictions\\731036_20260929\\predictions.npz": "c81f37afbe4d3af1ee63b965407a3d679454fa349beaedf69cf9e6c4734c2865",
+    "E:\\mer_fusion_project\\stage3_fixed_mask_assignment\\CREMA-D\\predictions\\731036_20260930\\predictions.npz": "c9ba29473627a454378dc092398acd8feecca60b82aa715b3021e23930604fe0",
+    "E:\\mer_fusion_project\\stage3_fixed_mask_assignment\\CREMA-D\\predictions\\731036_20261001\\predictions.npz": "5fcd5466a63ef95804c04511a53825760e096b62a3899c3aea42733806e88f5d",
+    "E:\\mer_fusion_project\\stage3_fixed_mask_assignment\\CREMA-D\\predictions\\731037_20260929\\predictions.npz": "837bc8bd17c144826e7c098abb34bf34cfdeb4a3c0219bf65e65686fa06bc7e2",
+    "E:\\mer_fusion_project\\stage3_fixed_mask_assignment\\CREMA-D\\predictions\\731037_20260930\\predictions.npz": "ba1396c5138b0fef61ff7ad2953c9b571e8add83efe5c25b6cb44c72a7e97caf",
+    "E:\\mer_fusion_project\\stage3_fixed_mask_assignment\\CREMA-D\\predictions\\731037_20261001\\predictions.npz": "69d6c874183be7520f2f5bc413909e44a58121416d48dc13a17e2797fc7093c8"
+  }
+}

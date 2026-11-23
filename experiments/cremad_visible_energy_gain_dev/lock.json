@@ -1,0 +1,37 @@
+{
+  "utc": "2026-11-23T01:05:43.751308+00:00",
+  "script": "c36a7944385c0299bb560ec91fcae8adca3f60cb0b2e6d58b57f182744904162",
+  "sha256": {
+    "E:\\mer_fusion_project\\stage3_fixed_mask_assignment\\CREMA-D\\inputs\\val.npz": "e6001627946973d7c9eae8f272f258c3f638b2b66221df8810df2ad61ca1fdd6",
+    "E:\\mer_fusion_project\\stage7_segment_visibility_weighting\\split.csv": "20fd17a68965c00e9f471dd1dab79dbc76c49a9a0f8ee4b0e6d1112a576b5de7",
+    "E:\\mer_fusion_project\\stage2_train_access\\train.py": "868b203e3d754fc9fde5719f1be5617132ceb74ee319d7266765c68e618cec94",
+    "E:\\mer_fusion_project\\cremad_visible_energy_audio_head\\voice_model.py": "cb44c22c7d071a37eb5b46a46984ba4fe7dfd49999c6797ca7b54b5cad36b576",
+    "E:\\mer_fusion_project\\cremad_visible_energy_audio_head\\fits_frozen.json": "a2f2601cc1e924284ed52d7f43f681a26b85b1d11393c29ccfcf4e9e36250028",
+    "E:\\mer_fusion_project\\cremad_visible_energy_audio_head\\fits\\731035_20260929\\prosody.pt": "bf3cc3c760d5be04f03161641636c67eb1961c2eeda58ba1d835bf6aa8a004e7",
+    "E:\\mer_fusion_project\\stage7_segment_visibility_weighting\\fits\\731035_20260929\\video_outputs.npz": "543e26c4bae768432569befcdf8b3717bb657645610877d1fb4ff49f90081f50",
+    "E:\\mer_fusion_project\\cremad_visible_energy_audio_head\\fits\\731035_20260930\\prosody.pt": "7ef865da4af30058f8ab1a3ad1f8d0bf8d3c905277718b26676f28cafb75dc60",
+    "E:\\mer_fusion_project\\stage7_segment_visibility_weighting\\fits\\731035_20260930\\video_outputs.npz": "8d6821bb3eb253af492b9482eaf73807dd8012125b231c4414049308f7c62071",
+    "E:\\mer_fusion_project\\cremad_visible_energy_audio_head\\fits\\731035_20261001\\prosody.pt": "811c703ef72c8b01d2efeb936042651e0f62982e5326ae22f7a9f14154238bec",
+    "E:\\mer_fusion_project\\stage7_segment_visibility_weighting\\fits\\731035_20261001\\video_outputs.npz": "813588a0c9b525f71443acaa3c8483eb52ebfb80de2d81137519c97c6d53902d",
+    "E:\\mer_fusion_project\\cremad_visible_energy_audio_head\\fits\\731036_20260929\\prosody.pt": "396fbfeb27b75e60e19cc9e3b4b8d860a3c65e385691e5007d9de8664da4080b",
+    "E:\\mer_fusion_project\\stage7_segment_visibility_weighting\\fits\\731036_20260929\\video_outputs.npz": "543e26c4bae768432569befcdf8b3717bb657645610877d1fb4ff49f90081f50",
+    "E:\\mer_fusion_project\\cremad_visible_energy_audio_head\\fits\\731036_20260930\\prosody.pt": "53c4be271055fb9172ec3646126b19135efdf0b6875dd7c54c9de4813a7076bb",
+    "E:\\mer_fusion_project\\stage7_segment_visibility_weighting\\fits\\731036_20260930\\video_outputs.npz": "8d6821bb3eb253af492b9482eaf73807dd8012125b231c4414049308f7c62071",
+    "E:\\mer_fusion_project\\cremad_visible_energy_audio_head\\fits\\731036_20261001\\prosody.pt": "8d37de3e952cbdd822a7fea69ad9273d37b611a004d2508b7178db99daf3172a",
+    "E:\\mer_fusion_project\\stage7_segment_visibility_weighting\\fits\\731036_20261001\\video_outputs.npz": "813588a0c9b525f71443acaa3c8483eb52ebfb80de2d81137519c97c6d53902d",
+    "E:\\mer_fusion_project\\cremad_visible_energy_audio_head\\fits\\731037_20260929\\prosody.pt": "73be905e8e7122a5f6f4f29582cfbee94204185e24e7f68cd2ddf7fd0ab6e6cf",
+    "E:\\mer_fusion_project\\stage7_segment_visibility_weighting\\fits\\731037_20260929\\video_outputs.npz": "543e26c4bae768432569befcdf8b3717bb657645610877d1fb4ff49f90081f50",
+    "E:\\mer_fusion_project\\cremad_visible_energy_audio_head\\fits\\731037_20260930\\prosody.pt": "4926bcf79ad46b2c66806e0f9cd9b54d9442a5ebe785437ad4bbb2d4c9284fcd",
+    "E:\\mer_fusion_project\\stage7_segment_visibility_weighting\\fits\\731037_20260930\\video_outputs.npz": "8d6821bb3eb253af492b9482eaf73807dd8012125b231c4414049308f7c62071",
+    "E:\\mer_fusion_project\\cremad_visible_energy_audio_head\\fits\\731037_20261001\\prosody.pt": "44eee592163a44b57e0b50b994d65c26f4ec011e235b7d96a06a01b8a5ba5bdf",
+    "E:\\mer_fusion_project\\stage7_segment_visibility_weighting\\fits\\731037_20261001\\video_outputs.npz": "813588a0c9b525f71443acaa3c8483eb52ebfb80de2d81137519c97c6d53902d"
+  },
+  "only_strengths": [
+    1,
+    2
+  ],
+  "weights": "historical stage2 validation_weights; reverse proxy primary, keep proxy and observed validation descriptive",
+  "gate": "2 minus 1 on reverse validation proxy, nine positive and paired 95% lower bound above zero; stop at development check, no new test scoring",
+  "inference": "No parameter fitting, no mask changes or extra training seeds. Residual strength doubles in logits space; video and base fixed.",
+  "uncertainty": "10,000 paired speaker draws seed 424242, conditional on frozen models, fixed legal validation views and full-development post-stratification weights."
+}

@@ -1,0 +1,17 @@
+﻿语料,比较,模型,参照,测试条件,Macro-F1差值（百分点）,说话人配对95%区间下限（百分点）,上限（百分点）,训练种子20260929差值（百分点）,训练种子20260930差值（百分点）,训练种子20261001差值（百分点）,原项目相对源文件
+CREMA-D,原始完整访问减零访问,B100,B0,保持,-5.534366,-6.428247,-4.660723,-5.318631,-5.554194,-5.730273,stage2_train_access/analysis/paired.csv
+CREMA-D,原始完整访问减零访问,B100,B0,解除,4.272850,3.378629,5.135517,4.461540,4.959680,3.397330,stage2_train_access/analysis/paired.csv
+CREMA-D,原始完整访问减零访问,B100,B0,反转,14.852892,13.584735,16.263247,15.079240,15.646503,13.832933,stage2_train_access/analysis/paired.csv
+CREMA-D,原始完整访问减零访问,B100,B0,六起点均衡,5.529398,4.507231,6.611283,6.064699,5.925812,4.597683,stage2_train_access/analysis/paired.csv
+CREMA-D,匹配删除段数的完整访问减零访问,M0,B0,保持,-5.674005,-6.858852,-4.571720,-5.115731,-6.005717,-5.900569,stage2_train_access/analysis/paired.csv
+CREMA-D,匹配删除段数的完整访问减零访问,M0,B0,解除,4.085099,2.901940,5.310361,3.912461,4.891513,3.451324,stage2_train_access/analysis/paired.csv
+CREMA-D,匹配删除段数的完整访问减零访问,M0,B0,反转,14.961282,13.475631,16.620919,13.954179,16.008395,14.921273,stage2_train_access/analysis/paired.csv
+CREMA-D,匹配删除段数的完整访问减零访问,M0,B0,六起点均衡,5.375302,4.234261,6.694100,5.465996,5.651902,5.008010,stage2_train_access/analysis/paired.csv
+RAVDESS,原始完整访问减零访问,B100,B0,保持,-4.576056,-7.596623,-1.701257,-2.083712,-2.715777,-8.928680,stage2_train_access/ravdess_locked/analysis/paired.csv
+RAVDESS,原始完整访问减零访问,B100,B0,解除,7.284116,3.936541,10.363613,6.951109,10.559822,4.341416,stage2_train_access/ravdess_locked/analysis/paired.csv
+RAVDESS,原始完整访问减零访问,B100,B0,反转,19.318942,13.567847,24.001211,16.829105,23.438590,17.689130,stage2_train_access/ravdess_locked/analysis/paired.csv
+RAVDESS,原始完整访问减零访问,B100,B0,六起点均衡,9.106509,5.391515,12.127207,8.012241,13.009465,6.297819,stage2_train_access/ravdess_locked/analysis/paired.csv
+RAVDESS,匹配删除段数的完整访问减零访问,M0,B0,保持,-5.220554,-7.872075,-2.684628,-3.655082,-3.077901,-8.928680,stage2_train_access/ravdess_locked/analysis/paired.csv
+RAVDESS,匹配删除段数的完整访问减零访问,M0,B0,解除,7.054029,4.680450,9.387561,7.734166,9.086505,4.341416,stage2_train_access/ravdess_locked/analysis/paired.csv
+RAVDESS,匹配删除段数的完整访问减零访问,M0,B0,反转,19.272249,14.668465,23.308912,17.932564,22.195054,17.689130,stage2_train_access/ravdess_locked/analysis/paired.csv
+RAVDESS,匹配删除段数的完整访问减零访问,M0,B0,六起点均衡,8.734018,6.286745,11.012740,8.015388,11.888847,6.297819,stage2_train_access/ravdess_locked/analysis/paired.csv

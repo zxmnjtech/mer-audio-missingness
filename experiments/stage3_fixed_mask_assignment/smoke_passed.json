@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "assignment": 731035,
+  "training_seed": 20260929,
+  "checks": [
+    "frozen code and inputs",
+    "identical paired initialization, order, epochs and validation pack",
+    "five-bin-only loader",
+    "denied five forbidden inputs per fit",
+    "NumPy checkpoint replay for all six starts and complete input",
+    "full-sample sklearn balanced evaluation"
+  ]
+}

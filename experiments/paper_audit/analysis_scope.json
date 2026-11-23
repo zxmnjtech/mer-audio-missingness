@@ -1,0 +1,9 @@
+{
+  "status": "Post hoc after stages 1–8. Exploratory evaluation of archived predictions.",
+  "dataset": "All 1,456 CREMA-D main-test clips; no filters on human agreement or ties.",
+  "comparison": "Stage 3 permanent class-independent B minus class-related A, original MLPs.",
+  "measure": "Fraction of clean audiovisual crowd votes assigned to the predicted class; six starts, then nine paired models, equally weighted; clips equally weighted.",
+  "uncertainty": "Paired speaker percentile interval using the 10,000 historical cluster draws. Conditional on models, fixed six starts and recorded panel of human judgments.",
+  "study_code_sha256": "0c2c892ef061c57be13d8f1711a14e7d59e0b77fe3950eb2fa0e8e796739cd67",
+  "time_utc": "2026-11-22T12:43:31.919537+00:00"
+}

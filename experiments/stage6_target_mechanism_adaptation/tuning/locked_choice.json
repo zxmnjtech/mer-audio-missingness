@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-21T12:12:53.361326+00:00",
+  "ridge": 1.0,
+  "source_only_paths": [
+    "E:\\mer_fusion_project\\stage6_target_mechanism_adaptation\\CREMA-D\\cal\\source.npz",
+    "E:\\mer_fusion_project\\stage6_target_mechanism_adaptation\\CREMA-D\\source\\class_prior.npy"
+  ],
+  "fold_actors": [
+    [
+      1080,
+      1002,
+      1044
+    ],
+    [
+      1037,
+      1006,
+      1028
+    ],
+    [
+      1063,
+      1087,
+      1011
+    ]
+  ],
+  "NLL": {
+    "0.001": 2.115221219509346,
+    "0.01": 2.0865804767600227,
+    "0.1": 1.939528502654922,
+    "1.0": 1.716039022790245
+  }
+}

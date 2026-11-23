@@ -1,0 +1,30 @@
+{
+  "utc": "2026-11-21T09:12:31.705765+00:00",
+  "dataset": "CREMA-D",
+  "mask": 731035,
+  "training": 20260929,
+  "n": 1456,
+  "positions": 6,
+  "all_three_historical_argmax_exact": true,
+  "lambda0_max_abs_metric_differences": {
+    "six": 0.0,
+    "keep": 0.0,
+    "unlink": 5.551115123125783e-17,
+    "reverse": 5.551115123125783e-17
+  },
+  "row_sums_checked": true,
+  "common_position_distribution_invariant": true,
+  "count_split_checks": {
+    "assignment": 731035,
+    "n": 4485,
+    "val_overlap": 0,
+    "test_overlap": 0,
+    "rng_exact": true,
+    "archive_members_read": [
+      "idx",
+      "y",
+      "slots"
+    ],
+    "manifest_match": true
+  }
+}

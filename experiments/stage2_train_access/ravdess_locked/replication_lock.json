@@ -1,0 +1,25 @@
+{
+  "created_before_RAVDESS_fitting_and_scoring": true,
+  "classes": {
+    "01": "NEU",
+    "03": "HAP",
+    "04": "SAD",
+    "05": "ANG",
+    "06": "FEA",
+    "07": "DIS"
+  },
+  "task": "speech (01) six emotions shared with CREMA-D; exclude calm and surprise",
+  "splits": "historical temporal train/val and historical held-out test; speaker independent; no retraining on CREMA-D",
+  "primary": "MacroF1 on reverse, B100 minus B0; replication if all seed drops positive and paired 95% lower bound >2 percentage points",
+  "secondary": "B vs tuned video, dose-matched full access, B25, C and D, balanced six starts; same selection rules and 2pp tolerance",
+  "media": "published audio-only WAV, ffmpeg mono 16k; local WavLM eight disjoint bins; 1536d historical CLIP global visual",
+  "hashes": {
+    "E:\\mer_fusion_project\\stage2_train_access\\ravdess_locked\\train.py": "868b203e3d754fc9fde5719f1be5617132ceb74ee319d7266765c68e618cec94",
+    "E:\\mer_fusion_project\\stage2_train_access\\ravdess_locked\\evaluate.py": "4288620be6a3901baff77abae9e604a9128f04a226ddca8358c2e0273029104b",
+    "E:\\mer_fusion_project\\stage2_train_access\\ravdess_locked\\protocol.json": "63d20f8f0ddc5944e628ba069fae40f221dc8c2161d069675d3e42bea3fc8fea",
+    "E:\\mer_fusion_project\\stage2_train_access\\ravdess.py": "9b19598d12c8fc51349a6358ef74a271564b43259561549dc5021294d714f020",
+    "E:\\mer_fusion_project\\stage2_train_access\\summarize_both.py": "43c449224b4cb56e1fe1f661a51ffe6c97da978831bcff5025c4a918bbe00bc5",
+    "E:\\mer_fusion_project\\stage2_train_access\\build.py": "ce2a06dbfd51d77152fe2cd3d5a56d482e815b2ea24c627d7302a4703d95ca52",
+    "E:\\mer_fusion_project\\cremad_missing_shift_20261121_r1\\prepare.py": "92e7ab421d79ae80f7d877102c2bc547b96ba6e852883ba5322d7455d1c2965f"
+  }
+}
