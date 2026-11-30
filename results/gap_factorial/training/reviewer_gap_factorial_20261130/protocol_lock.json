@@ -1,0 +1,51 @@
+{
+  "utc": "2026-11-30T01:25:30.211496+00:00",
+  "design": {
+    "title": "Within-class redrawing at fixed class-by-gap-start counts",
+    "status": "Exploratory completion of the historical Table 6 factorial; two previously examined corpora",
+    "datasets": {
+      "CREMA-D": {
+        "epochs": 6,
+        "test_n": 1456,
+        "test_speakers": 18
+      },
+      "RAVDESS": {
+        "epochs": 11,
+        "test_n": 352,
+        "test_speakers": 8
+      }
+    },
+    "assignment_seeds": [
+      731035,
+      731036,
+      731037
+    ],
+    "training_seeds": [
+      20260929,
+      20260930,
+      20261001
+    ],
+    "arms": {
+      "FC": "Stage 3 A. Permanent label-correlated initial gap; reuse existing predictions.",
+      "FB": "Stage 3 B. Permanent within-class balanced initial gaps; reuse existing predictions.",
+      "RB": "Historical reviewer bridge. Redraw FB starts by within-class permutation each epoch; reuse existing predictions.",
+      "RC": "New. Initialize at FC. For each subsequent epoch apply the RB permutation to FC initial starts within each class, preserving all 36 integer margins exactly."
+    },
+    "paired_controls": "Match historical seeds, initial parameters, ID order and minibatches. In each persistence contrast use the scaler estimated on the five initially visible segments and videos of its matching fixed arm. The correlated and balanced pairs can have different audio scalers and retained speech.",
+    "exposure": "Precisely 3 consecutive of 8 slots dropped per recording per epoch, 6 possible starts, exactly 5 visible. The redrawn fits have access to the 8 strictly local training embeddings to construct each view. Fixed fits are reused and historically received only the delivered 5. Video stays complete. No auxiliary masking or output correction.",
+    "model": "Stage 3 frozen encoders, 7688-dimensional concatenation, 64-unit ReLU MLP, 6 scores. AdamW lr 0.001, wd 0.001, unweighted cross entropy, historical batch partition of at most 256, no model or epoch selection.",
+    "evaluation": "Same test recordings and historical gap assignments for every arm. Blind six-start inference on five-segment deliveries, no test labels. Freeze all 18 RC predictions before reading truth for metric computation. First CREMA-D pair used for pipeline checks only.",
+    "primary": "One interaction per corpus: (RC-FC)-(RB-FB) for Macro-F1. Calculate separately at each of the six starts, then average equally, then average the nine contrasts equally. Positive sign means larger redrawing advantage with label-correlated counts.",
+    "secondary": "Simple effects RC-FC, RB-FB, FB-FC, RB-RC; interaction and simple effects under keep/unlink/reverse and UAR. Each historical stochastic condition averages 8 draw-specific scores. Report per-pair and speaker intervals. No seed or corpus pooling for inference.",
+    "uncertainty": "10000 shared paired test-speaker bootstrap draws per corpus; all four arms, assignments, fits, recordings and versions use identical weights per draw. Seed 424242. Ordinary percentile 95% intervals conditional on fixed models and evaluation masks; no familywise adjustment. Separately tabulate assignment/training seed variation.",
+    "decision": "Interpret sign, consistency and interval per corpus. An interval crossing zero cannot establish equivalence. Avoid causal decomposition of the separate three-corpus main result. No expansion to energy mechanisms, datasets, architectures, seeds or hyperparameters after inspecting results."
+  },
+  "code_sha256": {
+    "design.json": "4d404db17d4281f6b76389c47f6cdcd142faacfff0c85ca7600513c30a8da076",
+    "audit_inputs.py": "e8a3ea0ba397c8e95afa3c49b91f5288f5a9ee6350058bba2fa8901d5fa05dce",
+    "analysis_rc.py": "1a99195627ceddcaf1c861cbfcd4358eef7e09a6ff47d638cb1bacebcc56581d",
+    "train_rc.py": "762ba65dcc637a41c1ce6972e3ad0ec1828e1798ec47e5896974b901603dbebd",
+    "run_factorial.py": "9897feb1eceacf2a04db4cfe4b3e3f7eeff114ba6a1050bd9c40a7eab984651c"
+  },
+  "input_audit_sha256": "56ae993f358c729abaa8a0bda7d6d7752647a65669412dca51bab3e7767fc8b8"
+}

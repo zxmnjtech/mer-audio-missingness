@@ -44,3 +44,7 @@ sample_manifest.csv
 truth*.csv
 roles.csv
 split.csv
+
+!/results/gap_factorial/counts.npz
+/results/gap_factorial/recalculated_*.csv
+!/paper/reviewer_reproduction.zip

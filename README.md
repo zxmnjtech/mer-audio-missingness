@@ -1,4 +1,4 @@
-# Access to Complete Training Audio Shapes Robustness to Synthetic Missingness Shifts in Audiovisual Emotion Recognition
+# Training audiovisual emotion recognizers with fixed or resampled audio gaps under synthetic missingness shifts
 
 [中文复现说明](docs/README.zh-CN.md)
 
@@ -37,6 +37,20 @@ Macro-F1 difference in **percentage points**, calculated as full training-audio 
 | EmotionTalk | 6 / 3,543 | +12.37 [10.19, 13.52] | Only reversal was evaluated |
 
 The gaps are synthetic. Matching the deletion count still allows the two training conditions to retain different sounds. The intervals are conditional on the fitted models and test masks. EmotionTalk's six test speakers belong to two connected dialogue groups, and the corpus had been used in earlier research.
+
+## Redrawing with class-specific start counts held fixed
+
+A four-policy follow-up on CREMA-D and RAVDESS compared keeping each recording's gap with reassigning its start among recordings of the same emotion each epoch. Each fit retained exactly the same six start counts per emotion across epochs. Both policies saw five of eight segments per recording in each pass. The comparison was repeated with class-related and balanced counts. Nine paired fits per corpus crossed three initial allocations with three training seeds.
+
+| Paired macro-F1 contrast (percentage points) | CREMA-D | RAVDESS |
+| --- | ---: | ---: |
+| Primary six-start panel: redraw gain with class-related counts minus redraw gain with balanced counts [95% CI] | +4.89 [4.08, 5.72] | +6.25 [4.33, 8.89] |
+| Reversal: redrawn minus fixed under class-related counts | +9.50 | +14.72 |
+| Preservation: redrawn minus fixed under class-related counts [95% CI] | +0.10 [−0.69, +0.87] | −1.45 [−3.52, +0.34] |
+
+Each six-start score is the mean of six macro-F1 scores, one per start on all test recordings. In the unlinked panel, each emotion receives approximately equal proportions of early and late gaps. On CREMA-D the original three-corpus comparison used four visible segments per training pass and five at test. The follow-up used five in both. Their effects therefore describe different comparisons. Counts of heard positions from the replay describe training exposure; they do not establish which sounds caused a score change.
+
+After installing the NumPy dependency above, run `python results/gap_factorial/score.py` from the repository root to regenerate Table 6 and Supplementary Table S6. [Four-policy package, counts, estimates and training code](results/gap_factorial/) · [Three-corpus estimates, intervals and additional checks](paper/README.md)
 
 ## Repository guide
 
